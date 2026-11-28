@@ -56,17 +56,46 @@ def render_summary(summary, *, mobile=False, provider="Codex"):
             ("longestStreakDays", "最长连续天数", day_count, "天"),
             ("currentStreakDays", "当前连续天数", day_count, "天"),
         )
+    return render_summary_card(title, metrics, summary, mobile=mobile)
+
+
+def render_combined_summary(summary, *, end, approximate, mobile=False):
+    token_format = approximate_token_count if approximate else token_count
+    token_unit = "近似 Token" if approximate else "Token"
+    metrics = (
+        ("tokens", "年内 Token 数", token_format, token_unit),
+        ("peakDailyTokens", "年内单日峰值", token_format, token_unit),
+        ("longestTaskSeconds", "最长任务用时", duration, "秒"),
+        ("longestStreakDays", "最长连续天数", day_count, "天"),
+        ("currentStreakDays", "当前连续天数", day_count, "天"),
+    )
+    notes = (f"{end.year}-01-01 至 {end}", "已报告用量按日合计，活跃日期去重，任务取最长值")
+    return render_summary_card(
+        "Codex 与 Cursor 使用总览", metrics, summary, mobile=mobile, notes=notes,
+        description_note="最长任务用时取 Codex 和 Cursor 各自所报的可得最长值。",
+    )
+
+
+def approximate_token_count(number):
+    return "约 " + token_count(number)
+
+
+def render_summary_card(title, metrics, summary, *, mobile, notes=(), description_note=""):
     entries = []
     for key, label, formatter, unit in metrics:
         value = summary.get(key)
         shown = formatter(value) if value is not None else "—"
         detail = f"{label} {value:,} {unit}" if value is not None else f"{label}未提供"
         entries.append((label, shown, detail))
-    description = "；".join(detail for _, _, detail in entries)
+    description = "；".join([detail for _, _, detail in entries] + list(notes))
+    if description_note:
+        description += "；" + description_note
     width = MOBILE_WIDTH if mobile else WIDTH
     rows = (entries[:3], entries[3:]) if mobile else (entries,)
     row_height = 63
-    height = row_height * len(rows)
+    metrics_height = row_height * len(rows)
+    footer_lines = notes if mobile or not notes else (" · ".join(notes),)
+    height = metrics_height + (11 + 16 * len(footer_lines) if footer_lines else 0)
     elements = svg_header(title, description, height, width)
     elements.extend([
         f'<style>text{{font-family:{FONT};fill:#1f2328}}.caption{{fill:#63676c}}.frame{{fill:#fff;stroke:#e8e8e8}}.divider{{stroke:#ededed}}',
@@ -88,6 +117,11 @@ def render_summary(summary, *, mobile=False, provider="Codex"):
                 f'<text x="{center:.1f}" y="{top + 27}" text-anchor="middle" font-size="16" font-weight="500">{escape(shown)}</text>',
                 f'<text class="caption" x="{center:.1f}" y="{top + 48}" text-anchor="middle" font-size="14">{escape(label)}</text></g>',
             ])
+    if footer_lines:
+        elements.append(f'<path class="divider" d="M13 {metrics_height}h{width - 26}"/>')
+    for index, note in enumerate(footer_lines):
+        y = metrics_height + 18 + 16 * index
+        elements.append(f'<text class="caption" x="{width / 2:.1f}" y="{y}" text-anchor="middle" font-size="11">{escape(note)}</text>')
     return "\n".join([*elements, "</svg>"]) + "\n"
 
 

@@ -1,6 +1,6 @@
 # 云端 Codex 用量同步
 
-火山云上的 `zyx-profile-sync.timer` 每天北京时间 09:30 启动一次服务。服务从官方 Codex CLI 读取账号用量，在临时主干副本运行 `scripts/publish_activity.sh codex`。有数据变化时提交五份统计和热力图文件。系统错过一次定时后会在下次启动时补跑。
+火山云上的 `zyx-profile-sync.timer` 每天北京时间 09:30 启动一次服务。服务从官方 Codex CLI 读取账号用量，在临时主干副本运行 `scripts/publish_activity.sh codex`。每次刷新也会根据两个平台的逐日数据重算主页总览，有变化时一起提交。系统错过一次定时后会在下次启动时补跑。
 
 ## 恢复部署
 

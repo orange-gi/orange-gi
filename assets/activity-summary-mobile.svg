@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="169" viewBox="0 0 340 169" role="img" aria-labelledby="title desc">
+<title id="title">Codex 与 Cursor 使用总览</title>
+<desc id="desc">年内 Token 数 100,831,510,383 Token；年内单日峰值 3,795,587,605 Token；最长任务用时 102,397 秒；最长连续天数 104 天；当前连续天数 104 天；2026-01-01 至 2026-11-27；已报告用量按日合计，活跃日期去重，任务取最长值；最长任务用时取 Codex 和 Cursor 各自所报的可得最长值。</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif;fill:#1f2328}.caption{fill:#63676c}.frame{fill:#fff;stroke:#e8e8e8}.divider{stroke:#ededed}
+@media(prefers-color-scheme:dark){text{fill:#f0f3f6}.caption{fill:#aab1ba}.frame{fill:#0d1117;stroke:#30363d}.divider{stroke:#262c35}}</style>
+<rect class="frame" x=".5" y=".5" width="339" height="168" rx="16"/>
+<g><title>年内 Token 数 100,831,510,383 Token</title>
+<text x="56.7" y="27" text-anchor="middle" font-size="16" font-weight="500">1008.3亿</text>
+<text class="caption" x="56.7" y="48" text-anchor="middle" font-size="14">年内 Token 数</text></g>
+<path class="divider" d="M113.3 13v37"/>
+<g><title>年内单日峰值 3,795,587,605 Token</title>
+<text x="170.0" y="27" text-anchor="middle" font-size="16" font-weight="500">38亿</text>
+<text class="caption" x="170.0" y="48" text-anchor="middle" font-size="14">年内单日峰值</text></g>
+<path class="divider" d="M226.7 13v37"/>
+<g><title>最长任务用时 102,397 秒</title>
+<text x="283.3" y="27" text-anchor="middle" font-size="16" font-weight="500">1 天 4 小时</text>
+<text class="caption" x="283.3" y="48" text-anchor="middle" font-size="14">最长任务用时</text></g>
+<path class="divider" d="M13 63h314"/>
+<g><title>最长连续天数 104 天</title>
+<text x="85.0" y="90" text-anchor="middle" font-size="16" font-weight="500">104 天</text>
+<text class="caption" x="85.0" y="111" text-anchor="middle" font-size="14">最长连续天数</text></g>
+<path class="divider" d="M170.0 76v37"/>
+<g><title>当前连续天数 104 天</title>
+<text x="255.0" y="90" text-anchor="middle" font-size="16" font-weight="500">104 天</text>
+<text class="caption" x="255.0" y="111" text-anchor="middle" font-size="14">当前连续天数</text></g>
+<path class="divider" d="M13 126h314"/>
+<text class="caption" x="170.0" y="144" text-anchor="middle" font-size="11">2026-01-01 至 2026-11-27</text>
+<text class="caption" x="170.0" y="160" text-anchor="middle" font-size="11">已报告用量按日合计，活跃日期去重，任务取最长值</text>
+</svg>
