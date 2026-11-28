@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 
 PUBLIC_SOURCE = 'https://zhiyuxing.life/assets/yourself-21/mac-grid.webp'
-DEFAULT_OUTPUT = Path(__file__).resolve().parents[1] / 'assets' / 'yourself-preview.png'
+DEFAULT_OUTPUT = Path(__file__).resolve().parents[1] / 'assets' / 'zhiyuxing-preview.png'
 
 
 def main():
@@ -18,7 +18,7 @@ def main():
     parser.add_argument('--source', type=Path, help='Local image file. Uses the public website image if omitted.')
     parser.add_argument('--crop', type=int, nargs=4, default=(109, 42, 1308, 882),
                         metavar=('LEFT', 'TOP', 'RIGHT', 'BOTTOM'))
-    parser.add_argument('--title', default='知与行 Yourself')
+    parser.add_argument('--title', default='知与行')
     parser.add_argument('--font', type=Path, required=True, help='Medium-weight font covering Chinese and Latin.')
     parser.add_argument('--font-index', type=int, default=0, help='Font index for a collection. PingFang SC Medium is 7.')
     parser.add_argument('--output', type=Path, default=DEFAULT_OUTPUT)
