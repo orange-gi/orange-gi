@@ -5,11 +5,24 @@
   </a>
 </p>
 
+### Codex
+
 <p>
   <a href="https://chatgpt.com/u/95hbrhn9zd">
     <picture>
       <source media="(max-width: 620px)" srcset="assets/codex-summary-mobile.svg">
       <img src="assets/codex-summary.svg" width="100%" alt="Codex 官方使用统计，含累计 Token、单日峰值、最长任务用时、最长与当前连续天数">
+    </picture>
+  </a>
+</p>
+
+### Cursor
+
+<p>
+  <a href="https://cursor.com/@insterest">
+    <picture>
+      <source media="(max-width: 620px)" srcset="assets/cursor-summary-mobile.svg">
+      <img src="assets/cursor-summary.svg" width="100%" alt="Cursor 统计，含年内 Token 总数和单日峰值、最长 Agent 用时、最长与当前连续天数">
     </picture>
   </a>
 </p>
@@ -26,18 +39,20 @@
   <a href="assets/codex-activity.json">
     <picture>
       <source media="(max-width: 620px)" srcset="assets/codex-heatmap-mobile.svg">
-      <img src="https://raw.githubusercontent.com/orange-gi/orange-gi/main/assets/codex-heatmap.svg?layout=daily" width="100%" alt="近十二个月的每日 Codex Token 活动，点击查看逐日数据">
+      <img src="https://raw.githubusercontent.com/orange-gi/orange-gi/refs/heads/main/assets/codex-heatmap.svg" width="100%" alt="近十二个月的每日 Codex Token 活动，点击查看逐日数据">
     </picture>
   </a>
 </p>
 
-[Codex 个人主页](https://chatgpt.com/u/95hbrhn9zd) · [逐日 Token 数据](assets/codex-activity.json)
+<p>
+  <a href="assets/cursor-activity.json">
+    <picture>
+      <source media="(max-width: 620px)" srcset="assets/cursor-heatmap-mobile.svg">
+      <img src="https://raw.githubusercontent.com/orange-gi/orange-gi/refs/heads/main/assets/cursor-heatmap.svg" width="100%" alt="近十二个月的每日 Cursor Token 活动，点击查看逐日数据">
+    </picture>
+  </a>
+</p>
 
-<details>
-<summary>Cursor 使用记录</summary>
-
-[![Cursor 年度使用热力图](assets/cursor-heatmap.svg)](https://cursor.com/@insterest)
-
-</details>
+[Codex 逐日数据](assets/codex-activity.json) · [Cursor 逐日数据](assets/cursor-activity.json)
 
 [个人网站](https://yuchengji.com) · [联系我](mailto:orange.gi@icloud.com)
