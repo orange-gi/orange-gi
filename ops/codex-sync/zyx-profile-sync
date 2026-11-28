@@ -1,0 +1,18 @@
+#!/bin/bash
+set -euo pipefail
+
+export GIT_SSH_COMMAND='ssh -F /dev/null -i /var/lib/zyx-profile-sync/.ssh/github-profile -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o BatchMode=yes'
+export GIT_TERMINAL_PROMPT=0
+export GIT_AUTHOR_NAME='Dusty' GIT_COMMITTER_NAME='Dusty'
+export GIT_AUTHOR_EMAIL='70623358+orange-gi@users.noreply.github.com'
+export GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+
+checkout="$(mktemp -d /tmp/zyx-profile-sync.XXXXXX)"
+trap 'rm -rf -- "$checkout"' EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+
+git clone --quiet --depth 1 --single-branch --branch main \
+  git@github.com:orange-gi/orange-gi.git "$checkout"
+cd "$checkout"
+bash scripts/publish_activity.sh codex

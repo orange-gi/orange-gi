@@ -1,0 +1,25 @@
+[Unit]
+Description=Publish Codex profile activity to GitHub
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=1h
+StartLimitBurst=3
+
+[Service]
+Type=oneshot
+User=zyx-profile-sync
+Group=zyx-profile-sync
+Environment=HOME=/var/lib/zyx-profile-sync
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+UnsetEnvironment=CODEX_HOME
+UMask=0077
+PrivateTmp=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/zyx-profile-sync
+ReadOnlyPaths=/var/lib/zyx-profile-sync/.ssh
+ExecStart=/usr/local/libexec/zyx-profile-sync
+TimeoutStartSec=10m
+Restart=on-failure
+RestartSec=5m
