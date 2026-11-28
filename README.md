@@ -26,7 +26,7 @@
   <a href="assets/codex-activity.json">
     <picture>
       <source media="(max-width: 620px)" srcset="assets/codex-heatmap-mobile.svg">
-      <img src="assets/codex-heatmap.svg" width="100%" alt="近十二个月的每日 Codex Token 活动，点击查看逐日数据">
+      <img src="https://raw.githubusercontent.com/orange-gi/orange-gi/main/assets/codex-heatmap.svg?layout=daily" width="100%" alt="近十二个月的每日 Codex Token 活动，点击查看逐日数据">
     </picture>
   </a>
 </p>
