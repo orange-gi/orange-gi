@@ -19,7 +19,7 @@
 <p>
   <a href="https://hot.zhiyuxing.life/"><img src="assets/psychhot-preview.png" width="234" alt="AI 心理学热点站，查看 AI 与心理学的每日精选和行业动态"></a>
   &nbsp;
-  <a href="https://zhiyuxing.life"><img src="assets/yourself-preview.png" width="234" alt="知与行 Yourself，查看 Mac 时间格与产品介绍"></a>
+  <a href="https://zhiyuxing.life"><img src="assets/yourself-preview.png" width="234" alt="知与行，查看 Mac 时间格与产品介绍"></a>
   &nbsp;
   <a href="https://github.com/orange-gi/yuchen-skills"><img src="assets/skills-preview.svg" width="234" alt="YuChen-Skills，查看 App Store 上架预审等开源 Agent Skills"></a>
 </p>
