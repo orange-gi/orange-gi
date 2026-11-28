@@ -1,30 +1,43 @@
-# Hi，我是于尘Dusty 👋
+<p align="center">
+  <a href="https://yuchengji.com">
+    <img src="assets/avatar.png" width="108" height="108" alt="访问于尘Dusty 的个人网站"><br>
+    <img src="assets/identity.svg" width="200" height="82" alt="于尘Dusty，@orange-gi">
+  </a>
+</p>
 
-对AI和心理学感兴趣,希望成为你的朋友.
+<p>
+  <a href="https://chatgpt.com/u/95hbrhn9zd">
+    <picture>
+      <source media="(max-width: 620px)" srcset="assets/codex-summary-mobile.svg">
+      <img src="assets/codex-summary.svg" width="100%" alt="Codex 官方使用统计，含累计 Token、单日峰值、最长任务用时、最长与当前连续天数">
+    </picture>
+  </a>
+</p>
 
+### 精选作品
 
-## 🛠️ 在做
+<p>
+  <a href="https://zhiyuxing.life"><img src="assets/yourself-preview.png" width="234" alt="知与行 Yourself，查看 Mac 时间格与产品介绍"></a>
+  &nbsp;
+  <a href="https://github.com/orange-gi/yuchen-skills"><img src="assets/skills-preview.svg" width="234" alt="YuChen-Skills，查看 App Store 上架预审等开源 Agent Skills"></a>
+</p>
 
-- **📱 [知与行](https://zhiyuxing.life)** — iOS App/微信小程序，陪你觉察,也陪你行动的AI伙伴。
-- **🧩 [yuchen-skills](https://github.com/orange-gi/yuchen-skills)** — 公开的 个人 Agent Skills 合集（SKILL.md + schema）。
+<p>
+  <a href="assets/codex-activity.json">
+    <picture>
+      <source media="(max-width: 620px)" srcset="assets/codex-heatmap-mobile.svg">
+      <img src="assets/codex-heatmap.svg" width="100%" alt="近十二个月的每日 Codex Token 活动，点击查看逐日数据">
+    </picture>
+  </a>
+</p>
 
+[Codex 个人主页](https://chatgpt.com/u/95hbrhn9zd) · [逐日 Token 数据](assets/codex-activity.json)
 
-## [Codex 个人主页(当前主用)](https://chatgpt.com/u/95hbrhn9zd)
-
-[![Codex 官方 Token 活动热力图](assets/codex-heatmap.svg)](https://chatgpt.com/u/95hbrhn9zd)
-
-
-
-## [Cursor 个人主页(很少用了,期待重逢的一天)](https://cursor.com/@insterest)
+<details>
+<summary>Cursor 使用记录</summary>
 
 [![Cursor 年度使用热力图](assets/cursor-heatmap.svg)](https://cursor.com/@insterest)
 
+</details>
 
-
-
-## 📫 找我
-
-- 🌐 主页：[yuchengji.com](https://yuchengji.com)
-- 📧 邮箱：orange.gi@icloud.com
-
----
+[个人网站](https://yuchengji.com) · [联系我](mailto:orange.gi@icloud.com)

@@ -12,7 +12,7 @@ import tempfile
 import time
 from zoneinfo import ZoneInfo
 
-from activity_card import compact, render_activity_card
+from activity_card import heatmap_start, render_heatmap, render_summary
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = "https://learn.chatgpt.com/docs/app-server"
@@ -85,7 +85,7 @@ def nonnegative_integer(value, label):
     return value
 
 
-def normalize_usage(usage, year):
+def normalize_usage(usage, year, previous=None):
     if not isinstance(usage, dict) or not isinstance(usage.get("summary"), dict):
         raise ValueError("Missing official usage summary")
     buckets = usage.get("dailyUsageBuckets")
@@ -110,6 +110,16 @@ def normalize_usage(usage, year):
                for key in SUMMARY_FIELDS if usage["summary"].get(key) is not None}
     all_total = sum(days.values())
     lifetime = summary.get("lifetimeTokens")
+    latest = max(selected)
+    start = heatmap_start(date.fromisoformat(latest)).isoformat()
+    previous_year = f"{year - 1:04}-"
+    prior = {}
+    if previous:
+        saved = previous.get("heatmap", {}).get("priorYearDays", []) + previous["days"]
+        prior.update((row["date"], row["tokens"]) for row in saved
+                     if start <= row["date"] and row["date"].startswith(previous_year))
+    prior.update((key, value) for key, value in days.items()
+                 if start <= key and key.startswith(previous_year))
     return {
         "source": {"documentation": SOURCE, "method": "account/usage/read",
                    "scope": "Official Codex token activity; Work and ordinary ChatGPT coverage are not independently established.",
@@ -117,23 +127,21 @@ def normalize_usage(usage, year):
                    "missingDates": "No reported activity; not proof of zero usage.",
                    "afterLatestDate": "Not covered by returned daily buckets."},
         "year": year,
-        "coverage": {"firstReportedDate": min(selected), "lastReportedDate": max(selected)},
+        "coverage": {"firstReportedDate": min(selected), "lastReportedDate": latest},
         "summary": {"official": summary, "yearReportedTokens": sum(selected.values()),
                     "yearActiveDays": sum(value > 0 for value in selected.values()),
                     "allReturnedBucketsTokens": all_total,
                     "returnedBucketsMatchLifetime": None if lifetime is None else all_total == lifetime,
                     "comparisonNote": "Lifetime and returned daily buckets may have different coverage; a mismatch does not invalidate returned dates."},
         "days": [{"date": key, "tokens": value} for key, value in selected.items()],
+        "heatmap": {"startDate": start, "endDate": latest,
+                    "priorYearDays": [{"date": key, "tokens": value} for key, value in sorted(prior.items())]},
     }
 
 
-def validate_refresh(data, output_dir):
+def validate_refresh(data, previous):
     """Reject stale or truncated responses before replacing a published year."""
-    previous_path = output_dir / "codex-activity.json"
-    if not previous_path.exists():
-        return
-    previous = json.loads(previous_path.read_text(encoding="utf-8"))
-    if previous.get("year") != data["year"]:
+    if previous is None or previous.get("year") != data["year"]:
         return
     if data["coverage"]["lastReportedDate"] < previous["coverage"]["lastReportedDate"]:
         raise ValueError("Usage response is older than the published data; keeping existing artifacts")
@@ -143,26 +151,35 @@ def validate_refresh(data, output_dir):
         raise ValueError("Usage response omits previously reported dates; keeping existing artifacts")
 
 
+def render_artifacts(data):
+    heatmap = data["heatmap"]
+    days = {date.fromisoformat(row["date"]): row["tokens"] for row in heatmap["priorYearDays"] + data["days"]}
+    end = date.fromisoformat(heatmap["endDate"])
+    summary = data["summary"]["official"]
+    return {
+        "codex-summary.svg": render_summary(summary),
+        "codex-summary-mobile.svg": render_summary(summary, mobile=True),
+        "codex-heatmap.svg": render_heatmap(days, end),
+        "codex-heatmap-mobile.svg": render_heatmap(days, end, mobile=True),
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--usage-json", type=Path, help="Read an already captured summary and daily buckets")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "assets")
     parser.add_argument("--year", type=int, default=datetime.now(ZoneInfo("Asia/Shanghai")).year)
     args = parser.parse_args()
+    previous_path = args.output_dir / "codex-activity.json"
+    previous = json.loads(previous_path.read_text(encoding="utf-8")) if previous_path.exists() else None
     usage = json.loads(args.usage_json.read_text()) if args.usage_json else read_official_usage()
-    data = normalize_usage(usage, args.year)
-    validate_refresh(data, args.output_dir)
+    data = normalize_usage(usage, args.year, previous)
+    validate_refresh(data, previous)
     summary = data["summary"]
     last = data["coverage"]["lastReportedDate"]
-    svg = render_activity_card(
-        title="Codex token activity", year=args.year,
-        days={row["date"]: row["tokens"] for row in data["days"]}, coverage_end=last,
-        subtitle=f"{compact(summary['yearReportedTokens'])} reported tokens · {summary['yearActiveDays']} active days",
-        footer=f"Data through {last}",
-    )
     # Validate and render everything before staging replacements. No raw response is saved.
     contents = {"codex-activity.json": json.dumps(data, ensure_ascii=False, indent=2) + "\n",
-                "codex-heatmap.svg": svg}
+                **render_artifacts(data)}
     args.output_dir.mkdir(parents=True, exist_ok=True)
     staged = []
     try:

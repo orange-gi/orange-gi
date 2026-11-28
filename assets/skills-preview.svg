@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="320" viewBox="0 0 468 320" role="img" aria-labelledby="title description">
+  <title id="title">YuChen-Skills</title>
+  <desc id="description">App Store 上架预审技能 app-store-review-precheck 的 SKILL.md 摘录</desc>
+  <rect width="468" height="320" rx="48" fill="#f7f7f6" />
+
+  <g transform="translate(0 -14)">
+    <rect x="63.5" y="55.5" width="341" height="209" rx="22" fill="#fff" stroke="#e7e6e2" />
+    <path d="M64 106.5h340" stroke="#efeeeb" />
+
+    <g fill="none" stroke="#646a65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M85 73h8l5 5v13H85zM93 73v5h5" />
+      <path d="M89 83h5m-5 4h5" />
+    </g>
+
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+      <text x="108" y="88" fill="#525852" font-size="15" font-weight="600">SKILL.md</text>
+      <text x="85" y="146" fill="#222823" font-size="19.5" font-weight="700">app-store-review-precheck</text>
+    </g>
+
+    <g font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+      <text x="85" y="177" fill="#343b35" font-size="16" font-weight="600">App Store 上架预审</text>
+      <text x="85" y="209" fill="#545b55" font-size="13.5">列出通过项、待补项与阻塞项</text>
+      <text x="85" y="230" fill="#545b55" font-size="13.5">预审结论可按 <tspan fill="#32624e" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">schema.json</tspan> 产出 JSON</text>
+    </g>
+  </g>
+
+  <text x="234" y="290" text-anchor="middle" fill="#424749" font-family="system-ui, sans-serif" font-size="24" font-weight="500">YuChen-Skills</text>
+</svg>
