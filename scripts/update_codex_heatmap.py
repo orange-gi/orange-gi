@@ -85,24 +85,30 @@ def nonnegative_integer(value, label):
     return value
 
 
-def normalize_usage(usage, year, previous=None):
+def normalize_usage(usage, year=None, previous=None):
     if not isinstance(usage, dict) or not isinstance(usage.get("summary"), dict):
         raise ValueError("Missing official usage summary")
     buckets = usage.get("dailyUsageBuckets")
     if not isinstance(buckets, list) or not buckets:
         raise ValueError("No official daily usage buckets; keeping existing artifacts")
     days = {}
+    today = datetime.now(ZoneInfo("Asia/Shanghai")).date()
     for bucket in buckets:
         if not isinstance(bucket, dict):
             raise ValueError("Invalid daily usage bucket")
         key = bucket.get("startDate")
-        if not isinstance(key, str) or date.fromisoformat(key).isoformat() != key:
+        if not isinstance(key, str):
             raise ValueError("Invalid official usage date")
-        if date.fromisoformat(key) > datetime.now(ZoneInfo("Asia/Shanghai")).date():
+        day = date.fromisoformat(key)
+        if day.isoformat() != key:
+            raise ValueError("Invalid official usage date")
+        if day > today:
             raise ValueError("Unexpected future usage date; keeping existing artifacts")
         if key in days:
             raise ValueError("Duplicate official usage date")
         days[key] = nonnegative_integer(bucket.get("tokens"), "daily tokens")
+    if year is None:
+        year = date.fromisoformat(max(days)).year
     selected = {k: v for k, v in sorted(days.items()) if date.fromisoformat(k).year == year}
     if not selected:
         raise ValueError("No daily usage buckets for requested year")
@@ -139,12 +145,20 @@ def normalize_usage(usage, year, previous=None):
     }
 
 
-def validate_refresh(data, previous):
-    """Reject stale or truncated responses before replacing a published year."""
-    if previous is None or previous.get("year") != data["year"]:
+def validate_refresh(data, previous, *, automatic_year=True):
+    """Reject stale or incomplete responses before replacing published artifacts."""
+    if previous is None:
         return
-    if data["coverage"]["lastReportedDate"] < previous["coverage"]["lastReportedDate"]:
+    same_year = previous["year"] == data["year"]
+    if ((automatic_year or same_year)
+            and data["coverage"]["lastReportedDate"] < previous["coverage"]["lastReportedDate"]):
         raise ValueError("Usage response is older than the published data; keeping existing artifacts")
+    missing_fields = previous["summary"]["official"].keys() - data["summary"]["official"].keys()
+    if missing_fields:
+        names = ", ".join(sorted(missing_fields))
+        raise ValueError(f"Usage response omits previously reported summary fields ({names}); keeping existing artifacts")
+    if not same_year:
+        return
     old_days = {row["date"] for row in previous["days"]}
     new_days = {row["date"] for row in data["days"]}
     if not old_days.issubset(new_days):
@@ -168,13 +182,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--usage-json", type=Path, help="Read an already captured summary and daily buckets")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "assets")
-    parser.add_argument("--year", type=int, default=datetime.now(ZoneInfo("Asia/Shanghai")).year)
+    parser.add_argument("--year", type=int, help="Year to export; defaults to the year of the latest official daily bucket")
     args = parser.parse_args()
     previous_path = args.output_dir / "codex-activity.json"
     previous = json.loads(previous_path.read_text(encoding="utf-8")) if previous_path.exists() else None
     usage = json.loads(args.usage_json.read_text()) if args.usage_json else read_official_usage()
     data = normalize_usage(usage, args.year, previous)
-    validate_refresh(data, previous)
+    validate_refresh(data, previous, automatic_year=args.year is None)
     summary = data["summary"]
     last = data["coverage"]["lastReportedDate"]
     # Validate and render everything before staging replacements. No raw response is saved.
@@ -193,7 +207,7 @@ def main():
     finally:
         for temporary, _ in staged:
             temporary.unlink(missing_ok=True)
-    print(f"Updated {args.year}: {summary['yearReportedTokens']:,} reported tokens; latest date {last}")
+    print(f"Updated {data['year']}: {summary['yearReportedTokens']:,} reported tokens; latest date {last}")
 
 
 if __name__ == "__main__":

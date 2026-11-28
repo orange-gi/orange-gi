@@ -1,4 +1,4 @@
-"""Render the published Codex summary and daily activity as standalone SVGs."""
+"""Render Codex and Cursor summaries and daily activity as standalone SVGs."""
 
 from datetime import date, timedelta
 from html import escape
@@ -37,23 +37,37 @@ def svg_header(title, description, height, width=WIDTH):
     ]
 
 
-def render_summary(summary, *, mobile=False):
-    metrics = (
-        ("lifetimeTokens", "累计 Token 数", token_count, "Token"),
-        ("peakDailyTokens", "单日 Token 峰值", token_count, "Token"),
-        ("longestRunningTurnSec", "最长任务用时", duration, "秒"),
-        ("longestStreakDays", "最长连续天数", day_count, "天"),
-        ("currentStreakDays", "当前连续天数", day_count, "天"),
-    )
-    description = "；".join(
-        f"{label} {summary[key]:,} {unit}" if key in summary else f"{label}未提供"
-        for key, label, _, unit in metrics
-    )
+def render_summary(summary, *, mobile=False, provider="Codex"):
+    if provider == "Cursor":
+        title = "Cursor 使用统计"
+        metrics = (
+            ("tokens", "年内 Token 数", token_count, "Token"),
+            ("peakDailyTokens", "年内单日峰值", token_count, "Token"),
+            ("longestAgentSeconds", "最长 Agent 用时", duration, "秒"),
+            ("longestStreakDays", "最长连续天数", day_count, "天"),
+            ("currentStreakDays", "当前连续天数", day_count, "天"),
+        )
+    else:
+        title = "Codex 官方使用统计"
+        metrics = (
+            ("lifetimeTokens", "累计 Token 数", token_count, "Token"),
+            ("peakDailyTokens", "单日 Token 峰值", token_count, "Token"),
+            ("longestRunningTurnSec", "最长任务用时", duration, "秒"),
+            ("longestStreakDays", "最长连续天数", day_count, "天"),
+            ("currentStreakDays", "当前连续天数", day_count, "天"),
+        )
+    entries = []
+    for key, label, formatter, unit in metrics:
+        value = summary.get(key)
+        shown = formatter(value) if value is not None else "—"
+        detail = f"{label} {value:,} {unit}" if value is not None else f"{label}未提供"
+        entries.append((label, shown, detail))
+    description = "；".join(detail for _, _, detail in entries)
     width = MOBILE_WIDTH if mobile else WIDTH
-    rows = (metrics[:3], metrics[3:]) if mobile else (metrics,)
+    rows = (entries[:3], entries[3:]) if mobile else (entries,)
     row_height = 63
     height = row_height * len(rows)
-    elements = svg_header("Codex 官方使用统计", description, height, width)
+    elements = svg_header(title, description, height, width)
     elements.extend([
         f'<style>text{{font-family:{FONT};fill:#1f2328}}.caption{{fill:#63676c}}.frame{{fill:#fff;stroke:#e8e8e8}}.divider{{stroke:#ededed}}',
         '@media(prefers-color-scheme:dark){text{fill:#f0f3f6}.caption{fill:#aab1ba}.frame{fill:#0d1117;stroke:#30363d}.divider{stroke:#262c35}}</style>',
@@ -64,13 +78,10 @@ def render_summary(summary, *, mobile=False):
         column = width / len(row)
         if row_index:
             elements.append(f'<path class="divider" d="M13 {top}h{width - 26}"/>')
-        for index, (key, label, formatter, unit) in enumerate(row):
+        for index, (label, shown, detail) in enumerate(row):
             if index:
                 divider = index * column
                 elements.append(f'<path class="divider" d="M{divider:.1f} {top + 13}v37"/>')
-            value = summary.get(key)
-            shown = formatter(value) if value is not None else "—"
-            detail = f"{label} {value:,} {unit}" if value is not None else f"{label}未提供"
             center = (index + .5) * column
             elements.extend([
                 f'<g><title>{escape(detail)}</title>',
@@ -87,7 +98,8 @@ def heatmap_start(end, months=12):
     return date(year, month + 1, 1)
 
 
-def render_grid(days, start, end, week_start, *, width, grid_top, step, peak):
+def render_grid(days, start, end, week_start, *, width, grid_top, step, peak, zero_class,
+                approximate_days):
     elements = []
     size = step - 3
     month_y = grid_top + 7 * step + 10
@@ -97,10 +109,11 @@ def render_grid(days, start, end, week_start, *, width, grid_top, step, peak):
         if value is None:
             css, label = "missing", "未报告活动"
         elif value == 0:
-            css, label = "zero", "0 Token"
+            css, label = zero_class, "0 Token"
         else:
             css = LEVELS[min(3, value * 4 // peak)]
-            label = f"{value:,} Token"
+            prefix = "约 " if day in approximate_days else ""
+            label = f"{prefix}{value:,} Token"
         delta = (day - week_start).days
         x = delta // 7 * step
         y = grid_top + delta % 7 * step
@@ -114,8 +127,8 @@ def render_grid(days, start, end, week_start, *, width, grid_top, step, peak):
     return elements
 
 
-def render_heatmap(days, end, *, mobile=False):
-    """Render official dates in Sunday-start weeks with a shared twelve-month scale."""
+def render_heatmap(days, end, *, mobile=False, provider="Codex", approximate_days=frozenset()):
+    """Render supplied dates in Sunday-start weeks with a shared twelve-month scale."""
     start = heatmap_start(end)
     ranges = [(start, end)]
     if mobile:
@@ -129,19 +142,31 @@ def render_heatmap(days, end, *, mobile=False):
     month_y = 35 + (len(ranges) - 1) * panel_spacing + 7 * step + 10
     height = int(month_y + 28)
     peak = max((value for day, value in days.items() if start <= day <= end), default=0)
-    description = f"{start} 至 {end} 的按日 Token 数。灰格表示未报告活动，带边框的灰格表示官方报告为零。"
-    elements = svg_header("Codex Token 活动", description, height, width)
+    title = f"{provider} Token 活动"
+    if provider == "Cursor":
+        description = f"{start} 至 {end} 的按日 Token 数。较浅的灰格为未报告活动，较深的灰格为已报告零使用。"
+        extra_style = '.cursor-zero{fill:#e2e5e8}@media(prefers-color-scheme:dark){.cursor-zero{fill:#303842}}'
+        zero_class = "cursor-zero"
+    else:
+        description = f"{start} 至 {end} 的按日 Token 数。灰格表示未报告活动，带边框的灰格表示官方报告为零。"
+        extra_style = ""
+        zero_class = "zero"
+    if any(start <= day <= end and days.get(day, 0) > 0 for day in approximate_days):
+        description += "带「约」的数值来自历史近似数据。"
+    elements = svg_header(title, description, height, width)
     elements.extend([
         f'<style>text{{font-family:{FONT};fill:#1f2328}}.muted{{fill:#63676c}}.surface{{fill:#fff}}.missing,.zero{{fill:#f0efed}}.zero{{stroke:#a8adb3;stroke-width:1}}',
         '.l1{fill:#c7e3ff}.l2{fill:#68b0fc}.l3{fill:#0580f5}.l4{fill:#034d95}',
-        '@media(prefers-color-scheme:dark){text{fill:#f0f3f6}.muted{fill:#aab1ba}.surface{fill:#0d1117}.missing,.zero{fill:#21262d}.zero{stroke:#747d89}.l1{fill:#224a72}.l2{fill:#2775bf}.l3{fill:#3295fa}.l4{fill:#83c4ff}}</style>',
+        '@media(prefers-color-scheme:dark){text{fill:#f0f3f6}.muted{fill:#aab1ba}.surface{fill:#0d1117}.missing,.zero{fill:#21262d}.zero{stroke:#747d89}.l1{fill:#224a72}.l2{fill:#2775bf}.l3{fill:#3295fa}.l4{fill:#83c4ff}}'
+        f'{extra_style}</style>',
         f'<rect class="surface" width="{width}" height="{height}"/>',
-        '<text x="0" y="17" font-size="16" font-weight="600">Token 活动</text>',
+        f'<text x="0" y="17" font-size="16" font-weight="600">{escape(title)}</text>',
         f'<text class="muted" x="{width}" y="17" text-anchor="end" font-size="14">按日</text>',
     ])
     for index, ((first, last), week) in enumerate(zip(ranges, week_starts)):
         elements.extend(render_grid(days, first, last, week, width=width,
-                                    grid_top=35 + index * panel_spacing, step=step, peak=peak))
+                                    grid_top=35 + index * panel_spacing, step=step, peak=peak,
+                                    zero_class=zero_class, approximate_days=approximate_days))
     legend_y = month_y + 22
     elements.extend([
         f'<text class="muted" x="0" y="{legend_y:.2f}" font-size="11">数据截至 {end}</text>',

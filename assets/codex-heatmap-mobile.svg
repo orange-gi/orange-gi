@@ -5,7 +5,7 @@
 .l1{fill:#c7e3ff}.l2{fill:#68b0fc}.l3{fill:#0580f5}.l4{fill:#034d95}
 @media(prefers-color-scheme:dark){text{fill:#f0f3f6}.muted{fill:#aab1ba}.surface{fill:#0d1117}.missing,.zero{fill:#21262d}.zero{stroke:#747d89}.l1{fill:#224a72}.l2{fill:#2775bf}.l3{fill:#3295fa}.l4{fill:#83c4ff}}</style>
 <rect class="surface" width="340" height="280"/>
-<text x="0" y="17" font-size="16" font-weight="600">Token 活动</text>
+<text x="0" y="17" font-size="16" font-weight="600">Codex Token 活动</text>
 <text class="muted" x="340" y="17" text-anchor="end" font-size="14">按日</text>
 <rect class="missing" x="0.00" y="47.70" width="9.70" height="9.70" rx="3"><title>2025-12-01 · 未报告活动</title></rect>
 <text class="muted" x="0.00" y="133.93" font-size="13">12月</text>
