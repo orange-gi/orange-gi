@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="126" viewBox="0 0 340 126" role="img" aria-labelledby="title desc">
 <title id="title">Codex 官方使用统计</title>
-<desc id="desc">累计 Token 数 87,433,538,116 Token；单日 Token 峰值 3,795,587,605 Token；最长任务用时 102,397 秒；最长连续天数 69 天；当前连续天数 69 天</desc>
+<desc id="desc">累计 Token 数 94,230,259,320 Token；单日 Token 峰值 4,981,012,157 Token；最长任务用时 102,397 秒；最长连续天数 70 天；当前连续天数 70 天</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif;fill:#1f2328}.caption{fill:#63676c}.frame{fill:#fff;stroke:#e8e8e8}.divider{stroke:#ededed}
 @media(prefers-color-scheme:dark){text{fill:#f0f3f6}.caption{fill:#aab1ba}.frame{fill:#0d1117;stroke:#30363d}.divider{stroke:#262c35}}</style>
 <rect class="frame" x=".5" y=".5" width="339" height="125" rx="16"/>
-<g><title>累计 Token 数 87,433,538,116 Token</title>
-<text x="56.7" y="27" text-anchor="middle" font-size="16" font-weight="500">874.3亿</text>
+<g><title>累计 Token 数 94,230,259,320 Token</title>
+<text x="56.7" y="27" text-anchor="middle" font-size="16" font-weight="500">942.3亿</text>
 <text class="caption" x="56.7" y="48" text-anchor="middle" font-size="14">累计 Token 数</text></g>
 <path class="divider" d="M113.3 13v37"/>
-<g><title>单日 Token 峰值 3,795,587,605 Token</title>
-<text x="170.0" y="27" text-anchor="middle" font-size="16" font-weight="500">38亿</text>
+<g><title>单日 Token 峰值 4,981,012,157 Token</title>
+<text x="170.0" y="27" text-anchor="middle" font-size="16" font-weight="500">49.8亿</text>
 <text class="caption" x="170.0" y="48" text-anchor="middle" font-size="14">单日 Token 峰值</text></g>
 <path class="divider" d="M226.7 13v37"/>
 <g><title>最长任务用时 102,397 秒</title>
 <text x="283.3" y="27" text-anchor="middle" font-size="16" font-weight="500">1 天 4 小时</text>
 <text class="caption" x="283.3" y="48" text-anchor="middle" font-size="14">最长任务用时</text></g>
 <path class="divider" d="M13 63h314"/>
-<g><title>最长连续天数 69 天</title>
-<text x="85.0" y="90" text-anchor="middle" font-size="16" font-weight="500">69 天</text>
+<g><title>最长连续天数 70 天</title>
+<text x="85.0" y="90" text-anchor="middle" font-size="16" font-weight="500">70 天</text>
 <text class="caption" x="85.0" y="111" text-anchor="middle" font-size="14">最长连续天数</text></g>
 <path class="divider" d="M170.0 76v37"/>
-<g><title>当前连续天数 69 天</title>
-<text x="255.0" y="90" text-anchor="middle" font-size="16" font-weight="500">69 天</text>
+<g><title>当前连续天数 70 天</title>
+<text x="255.0" y="90" text-anchor="middle" font-size="16" font-weight="500">70 天</text>
 <text class="caption" x="255.0" y="111" text-anchor="middle" font-size="14">当前连续天数</text></g>
 </svg>
