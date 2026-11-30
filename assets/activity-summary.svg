@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="736" height="90" viewBox="0 0 736 90" role="img" aria-labelledby="title desc">
 <title id="title">Codex 与 Cursor 使用总览</title>
-<desc id="desc">年内 Token 数 107,628,231,587 Token；年内单日峰值 4,981,012,157 Token；最长任务用时 102,397 秒；最长连续天数 105 天；当前连续天数 105 天；2026-01-01 至 2026-11-28；已报告用量按日合计，活跃日期去重，任务取最长值；最长任务用时取 Codex 和 Cursor 各自所报的可得最长值。</desc>
+<desc id="desc">年内 Token 数 108,569,725,409 Token；年内单日峰值 5,084,070,111 Token；最长任务用时 102,397 秒；最长连续天数 105 天；当前连续天数 105 天；2026-01-01 至 2026-11-28；已报告用量按日合计，活跃日期去重，任务取最长值；最长任务用时取 Codex 和 Cursor 各自所报的可得最长值。</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif;fill:#1f2328}.caption{fill:#63676c}.frame{fill:#fff;stroke:#e8e8e8}.divider{stroke:#ededed}
 @media(prefers-color-scheme:dark){text{fill:#f0f3f6}.caption{fill:#aab1ba}.frame{fill:#0d1117;stroke:#30363d}.divider{stroke:#262c35}}</style>
 <rect class="frame" x=".5" y=".5" width="735" height="89" rx="16"/>
-<g><title>年内 Token 数 107,628,231,587 Token</title>
-<text x="73.6" y="27" text-anchor="middle" font-size="16" font-weight="500">1076.3亿</text>
+<g><title>年内 Token 数 108,569,725,409 Token</title>
+<text x="73.6" y="27" text-anchor="middle" font-size="16" font-weight="500">1085.7亿</text>
 <text class="caption" x="73.6" y="48" text-anchor="middle" font-size="14">年内 Token 数</text></g>
 <path class="divider" d="M147.2 13v37"/>
-<g><title>年内单日峰值 4,981,012,157 Token</title>
-<text x="220.8" y="27" text-anchor="middle" font-size="16" font-weight="500">49.8亿</text>
+<g><title>年内单日峰值 5,084,070,111 Token</title>
+<text x="220.8" y="27" text-anchor="middle" font-size="16" font-weight="500">50.8亿</text>
 <text class="caption" x="220.8" y="48" text-anchor="middle" font-size="14">年内单日峰值</text></g>
 <path class="divider" d="M294.4 13v37"/>
 <g><title>最长任务用时 102,397 秒</title>
