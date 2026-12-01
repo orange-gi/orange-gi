@@ -1,394 +1,365 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="736" height="170" viewBox="0 0 736 170" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="178" viewBox="0 0 736 178" role="img" aria-labelledby="title desc">
 <title id="title">Cursor Token 活动</title>
-<desc id="desc">2025-12-01 至 2026-11-30 的按日 Token 数。较浅的灰格为未报告活动，较深的灰格为已报告零使用。</desc>
+<desc id="desc">2026-01-01 至 2026-12-02 的按日 Token 数。较浅的灰格为未报告活动，较深的灰格为已报告零使用。</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif;fill:#1f2328}.muted{fill:#63676c}.surface{fill:#fff}.missing,.zero{fill:#f0efed}.zero{stroke:#a8adb3;stroke-width:1}
 .l1{fill:#c7e3ff}.l2{fill:#68b0fc}.l3{fill:#0580f5}.l4{fill:#034d95}
 @media(prefers-color-scheme:dark){text{fill:#f0f3f6}.muted{fill:#aab1ba}.surface{fill:#0d1117}.missing,.zero{fill:#21262d}.zero{stroke:#747d89}.l1{fill:#224a72}.l2{fill:#2775bf}.l3{fill:#3295fa}.l4{fill:#83c4ff}}.cursor-zero{fill:#e2e5e8}@media(prefers-color-scheme:dark){.cursor-zero{fill:#303842}}</style>
-<rect class="surface" width="736" height="170"/>
+<rect class="surface" width="736" height="178"/>
 <text x="0" y="17" font-size="16" font-weight="600">Cursor Token 活动</text>
 <text class="muted" x="736" y="17" text-anchor="end" font-size="14">按日</text>
-<rect class="missing" x="0.00" y="48.94" width="10.94" height="10.94" rx="3"><title>2025-12-01 · 未报告活动</title></rect>
-<text class="muted" x="0.00" y="142.60" font-size="13">12月</text>
-<rect class="missing" x="0.00" y="62.89" width="10.94" height="10.94" rx="3"><title>2025-12-02 · 未报告活动</title></rect>
-<rect class="missing" x="0.00" y="76.83" width="10.94" height="10.94" rx="3"><title>2025-12-03 · 未报告活动</title></rect>
-<rect class="missing" x="0.00" y="90.77" width="10.94" height="10.94" rx="3"><title>2025-12-04 · 未报告活动</title></rect>
-<rect class="missing" x="0.00" y="104.72" width="10.94" height="10.94" rx="3"><title>2025-12-05 · 未报告活动</title></rect>
-<rect class="missing" x="0.00" y="118.66" width="10.94" height="10.94" rx="3"><title>2025-12-06 · 未报告活动</title></rect>
-<rect class="missing" x="13.94" y="35.00" width="10.94" height="10.94" rx="3"><title>2025-12-07 · 未报告活动</title></rect>
-<rect class="missing" x="13.94" y="48.94" width="10.94" height="10.94" rx="3"><title>2025-12-08 · 未报告活动</title></rect>
-<rect class="missing" x="13.94" y="62.89" width="10.94" height="10.94" rx="3"><title>2025-12-09 · 未报告活动</title></rect>
-<rect class="missing" x="13.94" y="76.83" width="10.94" height="10.94" rx="3"><title>2025-12-10 · 未报告活动</title></rect>
-<rect class="missing" x="13.94" y="90.77" width="10.94" height="10.94" rx="3"><title>2025-12-11 · 未报告活动</title></rect>
-<rect class="missing" x="13.94" y="104.72" width="10.94" height="10.94" rx="3"><title>2025-12-12 · 未报告活动</title></rect>
-<rect class="missing" x="13.94" y="118.66" width="10.94" height="10.94" rx="3"><title>2025-12-13 · 未报告活动</title></rect>
-<rect class="missing" x="27.89" y="35.00" width="10.94" height="10.94" rx="3"><title>2025-12-14 · 未报告活动</title></rect>
-<rect class="missing" x="27.89" y="48.94" width="10.94" height="10.94" rx="3"><title>2025-12-15 · 未报告活动</title></rect>
-<rect class="missing" x="27.89" y="62.89" width="10.94" height="10.94" rx="3"><title>2025-12-16 · 未报告活动</title></rect>
-<rect class="missing" x="27.89" y="76.83" width="10.94" height="10.94" rx="3"><title>2025-12-17 · 未报告活动</title></rect>
-<rect class="missing" x="27.89" y="90.77" width="10.94" height="10.94" rx="3"><title>2025-12-18 · 未报告活动</title></rect>
-<rect class="missing" x="27.89" y="104.72" width="10.94" height="10.94" rx="3"><title>2025-12-19 · 未报告活动</title></rect>
-<rect class="missing" x="27.89" y="118.66" width="10.94" height="10.94" rx="3"><title>2025-12-20 · 未报告活动</title></rect>
-<rect class="missing" x="41.83" y="35.00" width="10.94" height="10.94" rx="3"><title>2025-12-21 · 未报告活动</title></rect>
-<rect class="missing" x="41.83" y="48.94" width="10.94" height="10.94" rx="3"><title>2025-12-22 · 未报告活动</title></rect>
-<rect class="missing" x="41.83" y="62.89" width="10.94" height="10.94" rx="3"><title>2025-12-23 · 未报告活动</title></rect>
-<rect class="missing" x="41.83" y="76.83" width="10.94" height="10.94" rx="3"><title>2025-12-24 · 未报告活动</title></rect>
-<rect class="missing" x="41.83" y="90.77" width="10.94" height="10.94" rx="3"><title>2025-12-25 · 未报告活动</title></rect>
-<rect class="missing" x="41.83" y="104.72" width="10.94" height="10.94" rx="3"><title>2025-12-26 · 未报告活动</title></rect>
-<rect class="missing" x="41.83" y="118.66" width="10.94" height="10.94" rx="3"><title>2025-12-27 · 未报告活动</title></rect>
-<rect class="missing" x="55.77" y="35.00" width="10.94" height="10.94" rx="3"><title>2025-12-28 · 未报告活动</title></rect>
-<rect class="missing" x="55.77" y="48.94" width="10.94" height="10.94" rx="3"><title>2025-12-29 · 未报告活动</title></rect>
-<rect class="missing" x="55.77" y="62.89" width="10.94" height="10.94" rx="3"><title>2025-12-30 · 未报告活动</title></rect>
-<rect class="missing" x="55.77" y="76.83" width="10.94" height="10.94" rx="3"><title>2025-12-31 · 未报告活动</title></rect>
-<rect class="l1" x="55.77" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-01-01 · 335,915 Token</title></rect>
-<text class="muted" x="55.77" y="142.60" font-size="13">1月</text>
-<rect class="l1" x="55.77" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-01-02 · 411,466 Token</title></rect>
-<rect class="l1" x="55.77" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-01-03 · 8,554,970 Token</title></rect>
-<rect class="l1" x="69.72" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-01-04 · 13,623,037 Token</title></rect>
-<rect class="l1" x="69.72" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-01-05 · 2,305,958 Token</title></rect>
-<rect class="l1" x="69.72" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-01-06 · 1,176,136 Token</title></rect>
-<rect class="l1" x="69.72" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-01-07 · 21,454,302 Token</title></rect>
-<rect class="l1" x="69.72" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-01-08 · 13,229,225 Token</title></rect>
-<rect class="l1" x="69.72" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-01-09 · 34,718,228 Token</title></rect>
-<rect class="l1" x="69.72" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-01-10 · 7,790,755 Token</title></rect>
-<rect class="l1" x="83.66" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-01-11 · 4,662,976 Token</title></rect>
-<rect class="l1" x="83.66" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-01-12 · 2,859,101 Token</title></rect>
-<rect class="cursor-zero" x="83.66" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-01-13 · 0 Token</title></rect>
-<rect class="cursor-zero" x="83.66" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-01-14 · 0 Token</title></rect>
-<rect class="cursor-zero" x="83.66" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-01-15 · 0 Token</title></rect>
-<rect class="cursor-zero" x="83.66" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-01-16 · 0 Token</title></rect>
-<rect class="cursor-zero" x="83.66" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-01-17 · 0 Token</title></rect>
-<rect class="cursor-zero" x="97.60" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-01-18 · 0 Token</title></rect>
-<rect class="cursor-zero" x="97.60" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-01-19 · 0 Token</title></rect>
-<rect class="cursor-zero" x="97.60" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-01-20 · 0 Token</title></rect>
-<rect class="cursor-zero" x="97.60" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-01-21 · 0 Token</title></rect>
-<rect class="l1" x="97.60" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-01-22 · 31,602,382 Token</title></rect>
-<rect class="l1" x="97.60" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-01-23 · 80,352,752 Token</title></rect>
-<rect class="l1" x="97.60" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-01-24 · 23,940,250 Token</title></rect>
-<rect class="l1" x="111.55" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-01-25 · 894,140 Token</title></rect>
-<rect class="l1" x="111.55" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-01-26 · 19,541,277 Token</title></rect>
-<rect class="l1" x="111.55" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-01-27 · 47,851,022 Token</title></rect>
-<rect class="l1" x="111.55" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-01-28 · 11,417,292 Token</title></rect>
-<rect class="l1" x="111.55" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-01-29 · 71,083,337 Token</title></rect>
-<rect class="l1" x="111.55" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-01-30 · 2,547,872 Token</title></rect>
-<rect class="l1" x="111.55" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-01-31 · 16,201,915 Token</title></rect>
-<rect class="l1" x="125.49" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-02-01 · 31,056,034 Token</title></rect>
-<text class="muted" x="125.49" y="142.60" font-size="13">2月</text>
-<rect class="l1" x="125.49" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-02-02 · 3,003,399 Token</title></rect>
-<rect class="l1" x="125.49" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-02-03 · 3,941,293 Token</title></rect>
-<rect class="l1" x="125.49" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-02-04 · 2,144,038 Token</title></rect>
-<rect class="l1" x="125.49" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-02-05 · 13,410,784 Token</title></rect>
-<rect class="cursor-zero" x="125.49" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-02-06 · 0 Token</title></rect>
-<rect class="l1" x="125.49" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-02-07 · 1,307,257 Token</title></rect>
-<rect class="cursor-zero" x="139.43" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-02-08 · 0 Token</title></rect>
-<rect class="cursor-zero" x="139.43" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-02-09 · 0 Token</title></rect>
-<rect class="l1" x="139.43" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-02-10 · 11,856,887 Token</title></rect>
-<rect class="l1" x="139.43" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-02-11 · 2,108,186 Token</title></rect>
-<rect class="l1" x="139.43" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-02-12 · 4,756,882 Token</title></rect>
-<rect class="l1" x="139.43" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-02-13 · 1,396,700 Token</title></rect>
-<rect class="l1" x="139.43" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-02-14 · 24,102,051 Token</title></rect>
-<rect class="l1" x="153.38" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-02-15 · 13,208,720 Token</title></rect>
-<rect class="l1" x="153.38" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-02-16 · 2,091,912 Token</title></rect>
-<rect class="l1" x="153.38" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-02-17 · 5,392,521 Token</title></rect>
-<rect class="l1" x="153.38" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-02-18 · 25,949,691 Token</title></rect>
-<rect class="l2" x="153.38" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-02-19 · 99,226,690 Token</title></rect>
-<rect class="l2" x="153.38" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-02-20 · 87,318,277 Token</title></rect>
-<rect class="l1" x="153.38" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-02-21 · 73,494,046 Token</title></rect>
-<rect class="cursor-zero" x="167.32" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-02-22 · 0 Token</title></rect>
-<rect class="l1" x="167.32" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-02-23 · 19,635,057 Token</title></rect>
-<rect class="l1" x="167.32" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-02-24 · 30,040,843 Token</title></rect>
-<rect class="l1" x="167.32" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-02-25 · 31,637,538 Token</title></rect>
-<rect class="l4" x="167.32" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-02-26 · 334,815,150 Token</title></rect>
-<rect class="l2" x="167.32" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-02-27 · 92,292,530 Token</title></rect>
-<rect class="l1" x="167.32" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-02-28 · 41,255,899 Token</title></rect>
-<rect class="l1" x="181.26" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-03-01 · 4,364,027 Token</title></rect>
-<text class="muted" x="181.26" y="142.60" font-size="13">3月</text>
-<rect class="l1" x="181.26" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-03-02 · 55,256,083 Token</title></rect>
-<rect class="l1" x="181.26" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-03-03 · 17,338,384 Token</title></rect>
-<rect class="l1" x="181.26" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-03-04 · 9,098,515 Token</title></rect>
-<rect class="l1" x="181.26" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-03-05 · 20,889,931 Token</title></rect>
-<rect class="l1" x="181.26" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-03-06 · 61,262,380 Token</title></rect>
-<rect class="l1" x="181.26" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-03-07 · 78,982,622 Token</title></rect>
-<rect class="l1" x="195.21" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-03-08 · 41,882,941 Token</title></rect>
-<rect class="l3" x="195.21" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-03-09 · 180,512,314 Token</title></rect>
-<rect class="l2" x="195.21" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-03-10 · 106,591,682 Token</title></rect>
-<rect class="l1" x="195.21" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-03-11 · 83,080,837 Token</title></rect>
-<rect class="l1" x="195.21" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-03-12 · 43,857,347 Token</title></rect>
-<rect class="l1" x="195.21" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-03-13 · 47,738,274 Token</title></rect>
-<rect class="l1" x="195.21" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-03-14 · 6,041,724 Token</title></rect>
-<rect class="l1" x="209.15" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-03-15 · 75,603 Token</title></rect>
-<rect class="l1" x="209.15" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-03-16 · 53,419,529 Token</title></rect>
-<rect class="l1" x="209.15" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-03-17 · 26,820,143 Token</title></rect>
-<rect class="l1" x="209.15" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-03-18 · 47,411,011 Token</title></rect>
-<rect class="l1" x="209.15" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-03-19 · 64,646,071 Token</title></rect>
-<rect class="l1" x="209.15" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-03-20 · 45,392,001 Token</title></rect>
-<rect class="l2" x="209.15" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-03-21 · 154,116,415 Token</title></rect>
-<rect class="l1" x="223.09" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-03-22 · 71,727,253 Token</title></rect>
-<rect class="l2" x="223.09" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-03-23 · 159,797,442 Token</title></rect>
-<rect class="l1" x="223.09" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-03-24 · 46,226,241 Token</title></rect>
-<rect class="l1" x="223.09" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-03-25 · 41,086,865 Token</title></rect>
-<rect class="l1" x="223.09" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-03-26 · 61,120,082 Token</title></rect>
-<rect class="l2" x="223.09" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-03-27 · 87,030,631 Token</title></rect>
-<rect class="l2" x="223.09" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-03-28 · 102,714,926 Token</title></rect>
-<rect class="l1" x="237.04" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-03-29 · 64,037,380 Token</title></rect>
-<rect class="l2" x="237.04" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-03-30 · 89,897,865 Token</title></rect>
-<rect class="l1" x="237.04" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-03-31 · 73,490,726 Token</title></rect>
-<rect class="l2" x="237.04" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-04-01 · 93,858,965 Token</title></rect>
-<text class="muted" x="237.04" y="142.60" font-size="13">4月</text>
-<rect class="l1" x="237.04" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-04-02 · 22,794,656 Token</title></rect>
-<rect class="l1" x="237.04" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-04-03 · 58,125,515 Token</title></rect>
-<rect class="l1" x="237.04" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-04-04 · 28,687,596 Token</title></rect>
-<rect class="l1" x="250.98" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-04-05 · 54,847,371 Token</title></rect>
-<rect class="l1" x="250.98" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-04-06 · 71,210,791 Token</title></rect>
-<rect class="l1" x="250.98" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-04-07 · 17,508,914 Token</title></rect>
-<rect class="l1" x="250.98" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-04-08 · 15,038,182 Token</title></rect>
-<rect class="l2" x="250.98" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-04-09 · 97,799,020 Token</title></rect>
-<rect class="l1" x="250.98" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-04-10 · 47,584,350 Token</title></rect>
-<rect class="l1" x="250.98" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-04-11 · 66,748,326 Token</title></rect>
-<rect class="l1" x="264.92" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-04-12 · 60,187,625 Token</title></rect>
-<rect class="l2" x="264.92" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-04-13 · 113,191,525 Token</title></rect>
-<rect class="l2" x="264.92" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-04-14 · 106,499,725 Token</title></rect>
-<rect class="l2" x="264.92" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-04-15 · 98,619,303 Token</title></rect>
-<rect class="l3" x="264.92" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-04-16 · 197,752,599 Token</title></rect>
-<rect class="l2" x="264.92" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-04-17 · 131,425,450 Token</title></rect>
-<rect class="l2" x="264.92" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-04-18 · 124,471,215 Token</title></rect>
-<rect class="l1" x="278.87" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-04-19 · 71,490,621 Token</title></rect>
-<rect class="l2" x="278.87" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-04-20 · 166,617,919 Token</title></rect>
-<rect class="l3" x="278.87" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-04-21 · 237,332,756 Token</title></rect>
-<rect class="l1" x="278.87" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-04-22 · 68,611,108 Token</title></rect>
-<rect class="l2" x="278.87" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-04-23 · 134,890,058 Token</title></rect>
-<rect class="cursor-zero" x="278.87" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-04-24 · 0 Token</title></rect>
-<rect class="l1" x="278.87" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-04-25 · 31,998,840 Token</title></rect>
-<rect class="l1" x="292.81" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-04-26 · 41,686,655 Token</title></rect>
-<rect class="l2" x="292.81" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-04-27 · 149,897,870 Token</title></rect>
-<rect class="l1" x="292.81" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-04-28 · 71,831,065 Token</title></rect>
-<rect class="l1" x="292.81" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-04-29 · 236,219 Token</title></rect>
-<rect class="l1" x="292.81" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-04-30 · 8,322,706 Token</title></rect>
-<rect class="l1" x="292.81" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-05-01 · 6,373,558 Token</title></rect>
-<text class="muted" x="292.81" y="142.60" font-size="13">5月</text>
-<rect class="l1" x="292.81" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-05-02 · 42,367,463 Token</title></rect>
-<rect class="l1" x="306.75" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-05-03 · 5,261,409 Token</title></rect>
-<rect class="l1" x="306.75" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-05-04 · 23,908,710 Token</title></rect>
-<rect class="l2" x="306.75" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-05-05 · 108,621,456 Token</title></rect>
-<rect class="l1" x="306.75" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-05-06 · 32,576,700 Token</title></rect>
-<rect class="l1" x="306.75" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-05-07 · 19,171,655 Token</title></rect>
-<rect class="l1" x="306.75" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-05-08 · 72,152,783 Token</title></rect>
-<rect class="l1" x="306.75" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-05-09 · 13,453,264 Token</title></rect>
-<rect class="l1" x="320.70" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-05-10 · 61,262,000 Token</title></rect>
-<rect class="l1" x="320.70" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-05-11 · 32,311,964 Token</title></rect>
-<rect class="l1" x="320.70" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-05-12 · 28,190,822 Token</title></rect>
-<rect class="l1" x="320.70" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-05-13 · 15,311,235 Token</title></rect>
-<rect class="l1" x="320.70" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-05-14 · 10,532,060 Token</title></rect>
-<rect class="l1" x="320.70" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-05-15 · 64,904,648 Token</title></rect>
-<rect class="l1" x="320.70" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-05-16 · 68,763,146 Token</title></rect>
-<rect class="l1" x="334.64" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-05-17 · 63,663,075 Token</title></rect>
-<rect class="l1" x="334.64" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-05-18 · 18,992,824 Token</title></rect>
-<rect class="l1" x="334.64" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-05-19 · 14,950,349 Token</title></rect>
-<rect class="l1" x="334.64" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-05-20 · 3,431,430 Token</title></rect>
-<rect class="l1" x="334.64" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-05-21 · 10,948,072 Token</title></rect>
-<rect class="l2" x="334.64" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-05-22 · 105,373,439 Token</title></rect>
-<rect class="l1" x="334.64" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-05-23 · 49,434,437 Token</title></rect>
-<rect class="l1" x="348.58" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-05-24 · 54,337,745 Token</title></rect>
-<rect class="l2" x="348.58" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-05-25 · 89,599,762 Token</title></rect>
-<rect class="l1" x="348.58" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-05-26 · 59,737,139 Token</title></rect>
-<rect class="l1" x="348.58" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-05-27 · 12,387,156 Token</title></rect>
-<rect class="l1" x="348.58" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-05-28 · 23,301,059 Token</title></rect>
-<rect class="l1" x="348.58" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-05-29 · 48,543,030 Token</title></rect>
-<rect class="l1" x="348.58" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-05-30 · 8,597,256 Token</title></rect>
-<rect class="l1" x="362.53" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-05-31 · 42,366,064 Token</title></rect>
-<rect class="l1" x="362.53" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-06-01 · 20,049,023 Token</title></rect>
-<text class="muted" x="362.53" y="142.60" font-size="13">6月</text>
-<rect class="l1" x="362.53" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-06-02 · 14,530,289 Token</title></rect>
-<rect class="l1" x="362.53" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-06-03 · 23,818,572 Token</title></rect>
-<rect class="l1" x="362.53" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-06-04 · 19,037,125 Token</title></rect>
-<rect class="l2" x="362.53" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-06-05 · 152,741,298 Token</title></rect>
-<rect class="l2" x="362.53" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-06-06 · 109,507,718 Token</title></rect>
-<rect class="l1" x="376.47" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-06-07 · 19,568,553 Token</title></rect>
-<rect class="l2" x="376.47" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-06-08 · 119,852,801 Token</title></rect>
-<rect class="l1" x="376.47" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-06-09 · 9,392,839 Token</title></rect>
-<rect class="l1" x="376.47" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-06-10 · 23,003,615 Token</title></rect>
-<rect class="l1" x="376.47" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-06-11 · 77,143,707 Token</title></rect>
-<rect class="l1" x="376.47" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-06-12 · 68,082,950 Token</title></rect>
-<rect class="l1" x="376.47" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-06-13 · 37,135,259 Token</title></rect>
-<rect class="cursor-zero" x="390.42" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-06-14 · 0 Token</title></rect>
-<rect class="l1" x="390.42" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-06-15 · 63,261,211 Token</title></rect>
-<rect class="l1" x="390.42" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-06-16 · 33,659,989 Token</title></rect>
-<rect class="l1" x="390.42" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-06-17 · 10,409,724 Token</title></rect>
-<rect class="l2" x="390.42" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-06-18 · 105,273,120 Token</title></rect>
-<rect class="l1" x="390.42" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-06-19 · 2,634,676 Token</title></rect>
-<rect class="l1" x="390.42" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-06-20 · 21,370,334 Token</title></rect>
-<rect class="l2" x="404.36" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-06-21 · 142,436,662 Token</title></rect>
-<rect class="l1" x="404.36" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-06-22 · 79,964,638 Token</title></rect>
-<rect class="l2" x="404.36" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-06-23 · 108,639,914 Token</title></rect>
-<rect class="l2" x="404.36" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-06-24 · 139,441,199 Token</title></rect>
-<rect class="l2" x="404.36" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-06-25 · 158,940,032 Token</title></rect>
-<rect class="l2" x="404.36" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-06-26 · 119,793,400 Token</title></rect>
-<rect class="cursor-zero" x="404.36" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-06-27 · 0 Token</title></rect>
-<rect class="cursor-zero" x="418.30" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-06-28 · 0 Token</title></rect>
-<rect class="l1" x="418.30" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-06-29 · 48,828,622 Token</title></rect>
-<rect class="l1" x="418.30" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-06-30 · 23,958,538 Token</title></rect>
-<rect class="l1" x="418.30" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-07-01 · 63,494,367 Token</title></rect>
-<text class="muted" x="418.30" y="142.60" font-size="13">7月</text>
-<rect class="l1" x="418.30" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-07-02 · 44,692,055 Token</title></rect>
-<rect class="l1" x="418.30" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-07-03 · 79,147,529 Token</title></rect>
-<rect class="l1" x="418.30" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-07-04 · 48,586,043 Token</title></rect>
-<rect class="cursor-zero" x="432.25" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-07-05 · 0 Token</title></rect>
-<rect class="l1" x="432.25" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-07-06 · 19,665,548 Token</title></rect>
-<rect class="l1" x="432.25" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-07-07 · 50,599,844 Token</title></rect>
-<rect class="l1" x="432.25" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-07-08 · 74,883,861 Token</title></rect>
-<rect class="l2" x="432.25" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-07-09 · 119,300,268 Token</title></rect>
-<rect class="l2" x="432.25" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-07-10 · 107,671,176 Token</title></rect>
-<rect class="cursor-zero" x="432.25" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-07-11 · 0 Token</title></rect>
-<rect class="l1" x="446.19" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-07-12 · 8,682,235 Token</title></rect>
-<rect class="l1" x="446.19" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-07-13 · 25,889,779 Token</title></rect>
-<rect class="l1" x="446.19" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-07-14 · 33,544,987 Token</title></rect>
-<rect class="l2" x="446.19" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-07-15 · 99,242,199 Token</title></rect>
-<rect class="l1" x="446.19" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-07-16 · 23,229,283 Token</title></rect>
-<rect class="l1" x="446.19" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-07-17 · 41,819,029 Token</title></rect>
-<rect class="l1" x="446.19" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-07-18 · 14,237,067 Token</title></rect>
-<rect class="l1" x="460.13" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-07-19 · 229,556 Token</title></rect>
-<rect class="l1" x="460.13" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-07-20 · 8,011,696 Token</title></rect>
-<rect class="l2" x="460.13" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-07-21 · 100,298,530 Token</title></rect>
-<rect class="l1" x="460.13" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-07-22 · 40,209,861 Token</title></rect>
-<rect class="l1" x="460.13" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-07-23 · 2,958,438 Token</title></rect>
-<rect class="l2" x="460.13" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-07-24 · 141,029,167 Token</title></rect>
-<rect class="l2" x="460.13" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-07-25 · 113,332,431 Token</title></rect>
-<rect class="l1" x="474.08" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-07-26 · 23,109,105 Token</title></rect>
-<rect class="l1" x="474.08" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-07-27 · 33,542,238 Token</title></rect>
-<rect class="l1" x="474.08" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-07-28 · 66,167,814 Token</title></rect>
-<rect class="l2" x="474.08" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-07-29 · 98,546,893 Token</title></rect>
-<rect class="l2" x="474.08" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-07-30 · 166,767,895 Token</title></rect>
-<rect class="l2" x="474.08" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-07-31 · 113,384,193 Token</title></rect>
-<rect class="l1" x="474.08" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-08-01 · 45,157,111 Token</title></rect>
-<text class="muted" x="474.08" y="142.60" font-size="13">8月</text>
-<rect class="l1" x="488.02" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-08-02 · 68,329,060 Token</title></rect>
-<rect class="l1" x="488.02" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-08-03 · 53,018,162 Token</title></rect>
-<rect class="l1" x="488.02" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-08-04 · 29,516,384 Token</title></rect>
-<rect class="l1" x="488.02" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-08-05 · 1,890,960 Token</title></rect>
-<rect class="l2" x="488.02" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-08-06 · 123,485,350 Token</title></rect>
-<rect class="l2" x="488.02" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-08-07 · 91,799,994 Token</title></rect>
-<rect class="l1" x="488.02" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-08-08 · 23,089,555 Token</title></rect>
-<rect class="cursor-zero" x="501.96" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-08-09 · 0 Token</title></rect>
-<rect class="l1" x="501.96" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-08-10 · 49,800,776 Token</title></rect>
-<rect class="l1" x="501.96" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-08-11 · 55,414,233 Token</title></rect>
-<rect class="l1" x="501.96" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-08-12 · 5,948,601 Token</title></rect>
-<rect class="cursor-zero" x="501.96" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-08-13 · 0 Token</title></rect>
-<rect class="l1" x="501.96" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-08-14 · 8,374,501 Token</title></rect>
-<rect class="cursor-zero" x="501.96" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-08-15 · 0 Token</title></rect>
-<rect class="l1" x="515.91" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-08-16 · 9,820,943 Token</title></rect>
-<rect class="l2" x="515.91" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-08-17 · 142,391,846 Token</title></rect>
-<rect class="l2" x="515.91" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-08-18 · 118,306,853 Token</title></rect>
-<rect class="l1" x="515.91" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-08-19 · 45,810,308 Token</title></rect>
-<rect class="l1" x="515.91" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-08-20 · 8,168,539 Token</title></rect>
-<rect class="l1" x="515.91" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-08-21 · 31,864,983 Token</title></rect>
-<rect class="l1" x="515.91" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-08-22 · 10,791,790 Token</title></rect>
-<rect class="l1" x="529.85" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-08-23 · 495,339 Token</title></rect>
-<rect class="l1" x="529.85" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-08-24 · 51,167,869 Token</title></rect>
-<rect class="l2" x="529.85" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-08-25 · 141,035,587 Token</title></rect>
-<rect class="l2" x="529.85" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-08-26 · 112,260,847 Token</title></rect>
-<rect class="l2" x="529.85" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-08-27 · 87,621,977 Token</title></rect>
-<rect class="l2" x="529.85" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-08-28 · 143,253,290 Token</title></rect>
-<rect class="l1" x="529.85" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-08-29 · 65,366,154 Token</title></rect>
-<rect class="cursor-zero" x="543.79" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-08-30 · 0 Token</title></rect>
-<rect class="l2" x="543.79" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-08-31 · 102,477,924 Token</title></rect>
-<rect class="l2" x="543.79" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-09-01 · 160,883,140 Token</title></rect>
-<text class="muted" x="543.79" y="142.60" font-size="13">9月</text>
-<rect class="l3" x="543.79" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-09-02 · 224,226,381 Token</title></rect>
-<rect class="l2" x="543.79" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-09-03 · 150,399,353 Token</title></rect>
-<rect class="l1" x="543.79" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-09-04 · 70,329,142 Token</title></rect>
-<rect class="l1" x="543.79" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-09-05 · 70,299,483 Token</title></rect>
-<rect class="l1" x="557.74" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-09-06 · 79,281,964 Token</title></rect>
-<rect class="l1" x="557.74" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-09-07 · 57,373,780 Token</title></rect>
-<rect class="l1" x="557.74" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-09-08 · 79,673,071 Token</title></rect>
-<rect class="l1" x="557.74" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-09-09 · 2,737,351 Token</title></rect>
-<rect class="l1" x="557.74" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-09-10 · 3,298,809 Token</title></rect>
-<rect class="l1" x="557.74" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-09-11 · 21,756,388 Token</title></rect>
-<rect class="l1" x="557.74" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-09-12 · 3,451,672 Token</title></rect>
-<rect class="l1" x="571.68" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-09-13 · 1,219,019 Token</title></rect>
-<rect class="l1" x="571.68" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-09-14 · 2,399,789 Token</title></rect>
-<rect class="l1" x="571.68" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-09-15 · 18,760,366 Token</title></rect>
-<rect class="l1" x="571.68" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-09-16 · 16,530,479 Token</title></rect>
-<rect class="l1" x="571.68" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-09-17 · 20,407,248 Token</title></rect>
-<rect class="l1" x="571.68" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-09-18 · 600,218 Token</title></rect>
-<rect class="l1" x="571.68" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-09-19 · 646,812 Token</title></rect>
-<rect class="l1" x="585.62" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-09-20 · 34,283,735 Token</title></rect>
-<rect class="l1" x="585.62" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-09-21 · 894,218 Token</title></rect>
-<rect class="l1" x="585.62" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-09-22 · 1,572,082 Token</title></rect>
-<rect class="l1" x="585.62" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-09-23 · 1,099,732 Token</title></rect>
-<rect class="cursor-zero" x="585.62" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-09-24 · 0 Token</title></rect>
-<rect class="cursor-zero" x="585.62" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-09-25 · 0 Token</title></rect>
-<rect class="l2" x="585.62" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-09-26 · 86,317,780 Token</title></rect>
-<rect class="cursor-zero" x="599.57" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-09-27 · 0 Token</title></rect>
-<rect class="l2" x="599.57" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-09-28 · 90,199,057 Token</title></rect>
-<rect class="l2" x="599.57" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-09-29 · 91,110,533 Token</title></rect>
-<rect class="l1" x="599.57" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-09-30 · 12,685,119 Token</title></rect>
-<rect class="l1" x="599.57" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-10-01 · 1,494,469 Token</title></rect>
-<text class="muted" x="599.57" y="142.60" font-size="13">10月</text>
-<rect class="cursor-zero" x="599.57" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-10-02 · 0 Token</title></rect>
-<rect class="cursor-zero" x="599.57" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-10-03 · 0 Token</title></rect>
-<rect class="cursor-zero" x="613.51" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-10-04 · 0 Token</title></rect>
-<rect class="cursor-zero" x="613.51" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-10-05 · 0 Token</title></rect>
-<rect class="cursor-zero" x="613.51" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-10-06 · 0 Token</title></rect>
-<rect class="cursor-zero" x="613.51" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-10-07 · 0 Token</title></rect>
-<rect class="l1" x="613.51" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-10-08 · 830,843 Token</title></rect>
-<rect class="l1" x="613.51" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-10-09 · 217,189 Token</title></rect>
-<rect class="l1" x="613.51" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-10-10 · 574,688 Token</title></rect>
-<rect class="l1" x="627.45" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-10-11 · 2,779,165 Token</title></rect>
-<rect class="cursor-zero" x="627.45" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-10-12 · 0 Token</title></rect>
-<rect class="l1" x="627.45" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-10-13 · 8,152,967 Token</title></rect>
-<rect class="cursor-zero" x="627.45" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-10-14 · 0 Token</title></rect>
-<rect class="cursor-zero" x="627.45" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-10-15 · 0 Token</title></rect>
-<rect class="cursor-zero" x="627.45" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-10-16 · 0 Token</title></rect>
-<rect class="cursor-zero" x="627.45" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-10-17 · 0 Token</title></rect>
-<rect class="cursor-zero" x="641.40" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-10-18 · 0 Token</title></rect>
-<rect class="cursor-zero" x="641.40" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-10-19 · 0 Token</title></rect>
-<rect class="cursor-zero" x="641.40" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-10-20 · 0 Token</title></rect>
-<rect class="cursor-zero" x="641.40" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-10-21 · 0 Token</title></rect>
-<rect class="cursor-zero" x="641.40" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-10-22 · 0 Token</title></rect>
-<rect class="cursor-zero" x="641.40" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-10-23 · 0 Token</title></rect>
-<rect class="cursor-zero" x="641.40" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-10-24 · 0 Token</title></rect>
-<rect class="cursor-zero" x="655.34" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-10-25 · 0 Token</title></rect>
-<rect class="cursor-zero" x="655.34" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-10-26 · 0 Token</title></rect>
-<rect class="cursor-zero" x="655.34" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-10-27 · 0 Token</title></rect>
-<rect class="cursor-zero" x="655.34" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-10-28 · 0 Token</title></rect>
-<rect class="cursor-zero" x="655.34" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-10-29 · 0 Token</title></rect>
-<rect class="cursor-zero" x="655.34" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-10-30 · 0 Token</title></rect>
-<rect class="cursor-zero" x="655.34" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-10-31 · 0 Token</title></rect>
-<rect class="cursor-zero" x="669.28" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-11-01 · 0 Token</title></rect>
-<text class="muted" x="669.28" y="142.60" font-size="13">11月</text>
-<rect class="cursor-zero" x="669.28" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-11-02 · 0 Token</title></rect>
-<rect class="l1" x="669.28" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-11-03 · 22,081,801 Token</title></rect>
-<rect class="cursor-zero" x="669.28" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-11-04 · 0 Token</title></rect>
-<rect class="cursor-zero" x="669.28" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-11-05 · 0 Token</title></rect>
-<rect class="cursor-zero" x="669.28" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-11-06 · 0 Token</title></rect>
-<rect class="cursor-zero" x="669.28" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-11-07 · 0 Token</title></rect>
-<rect class="cursor-zero" x="683.23" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-11-08 · 0 Token</title></rect>
-<rect class="cursor-zero" x="683.23" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-11-09 · 0 Token</title></rect>
-<rect class="cursor-zero" x="683.23" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-11-10 · 0 Token</title></rect>
-<rect class="cursor-zero" x="683.23" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-11-11 · 0 Token</title></rect>
-<rect class="cursor-zero" x="683.23" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-11-12 · 0 Token</title></rect>
-<rect class="cursor-zero" x="683.23" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-11-13 · 0 Token</title></rect>
-<rect class="cursor-zero" x="683.23" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-11-14 · 0 Token</title></rect>
-<rect class="cursor-zero" x="697.17" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-11-15 · 0 Token</title></rect>
-<rect class="cursor-zero" x="697.17" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-11-16 · 0 Token</title></rect>
-<rect class="cursor-zero" x="697.17" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-11-17 · 0 Token</title></rect>
-<rect class="cursor-zero" x="697.17" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-11-18 · 0 Token</title></rect>
-<rect class="cursor-zero" x="697.17" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-11-19 · 0 Token</title></rect>
-<rect class="cursor-zero" x="697.17" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-11-20 · 0 Token</title></rect>
-<rect class="cursor-zero" x="697.17" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-11-21 · 0 Token</title></rect>
-<rect class="cursor-zero" x="711.11" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-11-22 · 0 Token</title></rect>
-<rect class="cursor-zero" x="711.11" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-11-23 · 0 Token</title></rect>
-<rect class="cursor-zero" x="711.11" y="62.89" width="10.94" height="10.94" rx="3"><title>2026-11-24 · 0 Token</title></rect>
-<rect class="cursor-zero" x="711.11" y="76.83" width="10.94" height="10.94" rx="3"><title>2026-11-25 · 0 Token</title></rect>
-<rect class="cursor-zero" x="711.11" y="90.77" width="10.94" height="10.94" rx="3"><title>2026-11-26 · 0 Token</title></rect>
-<rect class="cursor-zero" x="711.11" y="104.72" width="10.94" height="10.94" rx="3"><title>2026-11-27 · 0 Token</title></rect>
-<rect class="cursor-zero" x="711.11" y="118.66" width="10.94" height="10.94" rx="3"><title>2026-11-28 · 0 Token</title></rect>
-<rect class="cursor-zero" x="725.06" y="35.00" width="10.94" height="10.94" rx="3"><title>2026-11-29 · 0 Token</title></rect>
-<rect class="cursor-zero" x="725.06" y="48.94" width="10.94" height="10.94" rx="3"><title>2026-11-30 · 0 Token</title></rect>
-<text class="muted" x="0" y="164.60" font-size="11">数据截至 2026-11-30</text>
-<text class="muted" x="635" y="164.60" font-size="11">较少</text>
-<rect class="l1" x="663" y="155.60" width="9" height="9" rx="2"/>
-<rect class="l2" x="675" y="155.60" width="9" height="9" rx="2"/>
-<rect class="l3" x="687" y="155.60" width="9" height="9" rx="2"/>
-<rect class="l4" x="699" y="155.60" width="9" height="9" rx="2"/>
-<text class="muted" x="736" y="164.60" text-anchor="end" font-size="11">较多</text>
+<rect class="l1" x="0.00" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-01-01 · 335,915 Token</title></rect>
+<text class="muted" x="0.00" y="150.57" font-size="13">1月</text>
+<rect class="l1" x="0.00" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-01-02 · 411,466 Token</title></rect>
+<rect class="l1" x="0.00" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-01-03 · 8,554,970 Token</title></rect>
+<rect class="l1" x="15.08" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-01-04 · 13,623,037 Token</title></rect>
+<rect class="l1" x="15.08" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-01-05 · 2,305,958 Token</title></rect>
+<rect class="l1" x="15.08" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-01-06 · 1,176,136 Token</title></rect>
+<rect class="l1" x="15.08" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-01-07 · 21,454,302 Token</title></rect>
+<rect class="l1" x="15.08" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-01-08 · 13,229,225 Token</title></rect>
+<rect class="l1" x="15.08" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-01-09 · 34,718,228 Token</title></rect>
+<rect class="l1" x="15.08" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-01-10 · 7,790,755 Token</title></rect>
+<rect class="l1" x="30.16" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-01-11 · 4,662,976 Token</title></rect>
+<rect class="l1" x="30.16" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-01-12 · 2,859,101 Token</title></rect>
+<rect class="cursor-zero" x="30.16" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-01-13 · 0 Token</title></rect>
+<rect class="cursor-zero" x="30.16" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-01-14 · 0 Token</title></rect>
+<rect class="cursor-zero" x="30.16" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-01-15 · 0 Token</title></rect>
+<rect class="cursor-zero" x="30.16" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-01-16 · 0 Token</title></rect>
+<rect class="cursor-zero" x="30.16" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-01-17 · 0 Token</title></rect>
+<rect class="cursor-zero" x="45.24" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-01-18 · 0 Token</title></rect>
+<rect class="cursor-zero" x="45.24" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-01-19 · 0 Token</title></rect>
+<rect class="cursor-zero" x="45.24" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-01-20 · 0 Token</title></rect>
+<rect class="cursor-zero" x="45.24" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-01-21 · 0 Token</title></rect>
+<rect class="l1" x="45.24" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-01-22 · 31,602,382 Token</title></rect>
+<rect class="l1" x="45.24" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-01-23 · 80,352,752 Token</title></rect>
+<rect class="l1" x="45.24" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-01-24 · 23,940,250 Token</title></rect>
+<rect class="l1" x="60.33" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-01-25 · 894,140 Token</title></rect>
+<rect class="l1" x="60.33" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-01-26 · 19,541,277 Token</title></rect>
+<rect class="l1" x="60.33" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-01-27 · 47,851,022 Token</title></rect>
+<rect class="l1" x="60.33" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-01-28 · 11,417,292 Token</title></rect>
+<rect class="l1" x="60.33" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-01-29 · 71,083,337 Token</title></rect>
+<rect class="l1" x="60.33" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-01-30 · 2,547,872 Token</title></rect>
+<rect class="l1" x="60.33" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-01-31 · 16,201,915 Token</title></rect>
+<rect class="l1" x="75.41" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-02-01 · 31,056,034 Token</title></rect>
+<text class="muted" x="75.41" y="150.57" font-size="13">2月</text>
+<rect class="l1" x="75.41" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-02-02 · 3,003,399 Token</title></rect>
+<rect class="l1" x="75.41" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-02-03 · 3,941,293 Token</title></rect>
+<rect class="l1" x="75.41" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-02-04 · 2,144,038 Token</title></rect>
+<rect class="l1" x="75.41" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-02-05 · 13,410,784 Token</title></rect>
+<rect class="cursor-zero" x="75.41" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-02-06 · 0 Token</title></rect>
+<rect class="l1" x="75.41" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-02-07 · 1,307,257 Token</title></rect>
+<rect class="cursor-zero" x="90.49" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-02-08 · 0 Token</title></rect>
+<rect class="cursor-zero" x="90.49" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-02-09 · 0 Token</title></rect>
+<rect class="l1" x="90.49" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-02-10 · 11,856,887 Token</title></rect>
+<rect class="l1" x="90.49" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-02-11 · 2,108,186 Token</title></rect>
+<rect class="l1" x="90.49" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-02-12 · 4,756,882 Token</title></rect>
+<rect class="l1" x="90.49" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-02-13 · 1,396,700 Token</title></rect>
+<rect class="l1" x="90.49" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-02-14 · 24,102,051 Token</title></rect>
+<rect class="l1" x="105.57" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-02-15 · 13,208,720 Token</title></rect>
+<rect class="l1" x="105.57" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-02-16 · 2,091,912 Token</title></rect>
+<rect class="l1" x="105.57" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-02-17 · 5,392,521 Token</title></rect>
+<rect class="l1" x="105.57" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-02-18 · 25,949,691 Token</title></rect>
+<rect class="l2" x="105.57" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-02-19 · 99,226,690 Token</title></rect>
+<rect class="l2" x="105.57" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-02-20 · 87,318,277 Token</title></rect>
+<rect class="l1" x="105.57" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-02-21 · 73,494,046 Token</title></rect>
+<rect class="cursor-zero" x="120.65" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-02-22 · 0 Token</title></rect>
+<rect class="l1" x="120.65" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-02-23 · 19,635,057 Token</title></rect>
+<rect class="l1" x="120.65" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-02-24 · 30,040,843 Token</title></rect>
+<rect class="l1" x="120.65" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-02-25 · 31,637,538 Token</title></rect>
+<rect class="l4" x="120.65" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-02-26 · 334,815,150 Token</title></rect>
+<rect class="l2" x="120.65" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-02-27 · 92,292,530 Token</title></rect>
+<rect class="l1" x="120.65" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-02-28 · 41,255,899 Token</title></rect>
+<rect class="l1" x="135.73" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-03-01 · 4,364,027 Token</title></rect>
+<text class="muted" x="135.73" y="150.57" font-size="13">3月</text>
+<rect class="l1" x="135.73" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-03-02 · 55,256,083 Token</title></rect>
+<rect class="l1" x="135.73" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-03-03 · 17,338,384 Token</title></rect>
+<rect class="l1" x="135.73" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-03-04 · 9,098,515 Token</title></rect>
+<rect class="l1" x="135.73" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-03-05 · 20,889,931 Token</title></rect>
+<rect class="l1" x="135.73" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-03-06 · 61,262,380 Token</title></rect>
+<rect class="l1" x="135.73" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-03-07 · 78,982,622 Token</title></rect>
+<rect class="l1" x="150.82" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-03-08 · 41,882,941 Token</title></rect>
+<rect class="l3" x="150.82" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-03-09 · 180,512,314 Token</title></rect>
+<rect class="l2" x="150.82" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-03-10 · 106,591,682 Token</title></rect>
+<rect class="l1" x="150.82" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-03-11 · 83,080,837 Token</title></rect>
+<rect class="l1" x="150.82" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-03-12 · 43,857,347 Token</title></rect>
+<rect class="l1" x="150.82" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-03-13 · 47,738,274 Token</title></rect>
+<rect class="l1" x="150.82" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-03-14 · 6,041,724 Token</title></rect>
+<rect class="l1" x="165.90" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-03-15 · 75,603 Token</title></rect>
+<rect class="l1" x="165.90" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-03-16 · 53,419,529 Token</title></rect>
+<rect class="l1" x="165.90" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-03-17 · 26,820,143 Token</title></rect>
+<rect class="l1" x="165.90" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-03-18 · 47,411,011 Token</title></rect>
+<rect class="l1" x="165.90" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-03-19 · 64,646,071 Token</title></rect>
+<rect class="l1" x="165.90" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-03-20 · 45,392,001 Token</title></rect>
+<rect class="l2" x="165.90" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-03-21 · 154,116,415 Token</title></rect>
+<rect class="l1" x="180.98" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-03-22 · 71,727,253 Token</title></rect>
+<rect class="l2" x="180.98" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-03-23 · 159,797,442 Token</title></rect>
+<rect class="l1" x="180.98" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-03-24 · 46,226,241 Token</title></rect>
+<rect class="l1" x="180.98" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-03-25 · 41,086,865 Token</title></rect>
+<rect class="l1" x="180.98" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-03-26 · 61,120,082 Token</title></rect>
+<rect class="l2" x="180.98" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-03-27 · 87,030,631 Token</title></rect>
+<rect class="l2" x="180.98" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-03-28 · 102,714,926 Token</title></rect>
+<rect class="l1" x="196.06" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-03-29 · 64,037,380 Token</title></rect>
+<rect class="l2" x="196.06" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-03-30 · 89,897,865 Token</title></rect>
+<rect class="l1" x="196.06" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-03-31 · 73,490,726 Token</title></rect>
+<rect class="l2" x="196.06" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-04-01 · 93,858,965 Token</title></rect>
+<text class="muted" x="196.06" y="150.57" font-size="13">4月</text>
+<rect class="l1" x="196.06" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-04-02 · 22,794,656 Token</title></rect>
+<rect class="l1" x="196.06" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-04-03 · 58,125,515 Token</title></rect>
+<rect class="l1" x="196.06" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-04-04 · 28,687,596 Token</title></rect>
+<rect class="l1" x="211.14" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-04-05 · 54,847,371 Token</title></rect>
+<rect class="l1" x="211.14" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-04-06 · 71,210,791 Token</title></rect>
+<rect class="l1" x="211.14" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-04-07 · 17,508,914 Token</title></rect>
+<rect class="l1" x="211.14" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-04-08 · 15,038,182 Token</title></rect>
+<rect class="l2" x="211.14" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-04-09 · 97,799,020 Token</title></rect>
+<rect class="l1" x="211.14" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-04-10 · 47,584,350 Token</title></rect>
+<rect class="l1" x="211.14" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-04-11 · 66,748,326 Token</title></rect>
+<rect class="l1" x="226.22" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-04-12 · 60,187,625 Token</title></rect>
+<rect class="l2" x="226.22" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-04-13 · 113,191,525 Token</title></rect>
+<rect class="l2" x="226.22" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-04-14 · 106,499,725 Token</title></rect>
+<rect class="l2" x="226.22" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-04-15 · 98,619,303 Token</title></rect>
+<rect class="l3" x="226.22" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-04-16 · 197,752,599 Token</title></rect>
+<rect class="l2" x="226.22" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-04-17 · 131,425,450 Token</title></rect>
+<rect class="l2" x="226.22" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-04-18 · 124,471,215 Token</title></rect>
+<rect class="l1" x="241.31" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-04-19 · 71,490,621 Token</title></rect>
+<rect class="l2" x="241.31" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-04-20 · 166,617,919 Token</title></rect>
+<rect class="l3" x="241.31" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-04-21 · 237,332,756 Token</title></rect>
+<rect class="l1" x="241.31" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-04-22 · 68,611,108 Token</title></rect>
+<rect class="l2" x="241.31" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-04-23 · 134,890,058 Token</title></rect>
+<rect class="cursor-zero" x="241.31" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-04-24 · 0 Token</title></rect>
+<rect class="l1" x="241.31" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-04-25 · 31,998,840 Token</title></rect>
+<rect class="l1" x="256.39" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-04-26 · 41,686,655 Token</title></rect>
+<rect class="l2" x="256.39" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-04-27 · 149,897,870 Token</title></rect>
+<rect class="l1" x="256.39" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-04-28 · 71,831,065 Token</title></rect>
+<rect class="l1" x="256.39" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-04-29 · 236,219 Token</title></rect>
+<rect class="l1" x="256.39" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-04-30 · 8,322,706 Token</title></rect>
+<rect class="l1" x="256.39" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-05-01 · 6,373,558 Token</title></rect>
+<text class="muted" x="256.39" y="150.57" font-size="13">5月</text>
+<rect class="l1" x="256.39" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-05-02 · 42,367,463 Token</title></rect>
+<rect class="l1" x="271.47" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-05-03 · 5,261,409 Token</title></rect>
+<rect class="l1" x="271.47" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-05-04 · 23,908,710 Token</title></rect>
+<rect class="l2" x="271.47" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-05-05 · 108,621,456 Token</title></rect>
+<rect class="l1" x="271.47" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-05-06 · 32,576,700 Token</title></rect>
+<rect class="l1" x="271.47" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-05-07 · 19,171,655 Token</title></rect>
+<rect class="l1" x="271.47" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-05-08 · 72,152,783 Token</title></rect>
+<rect class="l1" x="271.47" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-05-09 · 13,453,264 Token</title></rect>
+<rect class="l1" x="286.55" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-05-10 · 61,262,000 Token</title></rect>
+<rect class="l1" x="286.55" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-05-11 · 32,311,964 Token</title></rect>
+<rect class="l1" x="286.55" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-05-12 · 28,190,822 Token</title></rect>
+<rect class="l1" x="286.55" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-05-13 · 15,311,235 Token</title></rect>
+<rect class="l1" x="286.55" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-05-14 · 10,532,060 Token</title></rect>
+<rect class="l1" x="286.55" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-05-15 · 64,904,648 Token</title></rect>
+<rect class="l1" x="286.55" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-05-16 · 68,763,146 Token</title></rect>
+<rect class="l1" x="301.63" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-05-17 · 63,663,075 Token</title></rect>
+<rect class="l1" x="301.63" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-05-18 · 18,992,824 Token</title></rect>
+<rect class="l1" x="301.63" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-05-19 · 14,950,349 Token</title></rect>
+<rect class="l1" x="301.63" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-05-20 · 3,431,430 Token</title></rect>
+<rect class="l1" x="301.63" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-05-21 · 10,948,072 Token</title></rect>
+<rect class="l2" x="301.63" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-05-22 · 105,373,439 Token</title></rect>
+<rect class="l1" x="301.63" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-05-23 · 49,434,437 Token</title></rect>
+<rect class="l1" x="316.71" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-05-24 · 54,337,745 Token</title></rect>
+<rect class="l2" x="316.71" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-05-25 · 89,599,762 Token</title></rect>
+<rect class="l1" x="316.71" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-05-26 · 59,737,139 Token</title></rect>
+<rect class="l1" x="316.71" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-05-27 · 12,387,156 Token</title></rect>
+<rect class="l1" x="316.71" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-05-28 · 23,301,059 Token</title></rect>
+<rect class="l1" x="316.71" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-05-29 · 48,543,030 Token</title></rect>
+<rect class="l1" x="316.71" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-05-30 · 8,597,256 Token</title></rect>
+<rect class="l1" x="331.80" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-05-31 · 42,366,064 Token</title></rect>
+<rect class="l1" x="331.80" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-06-01 · 20,049,023 Token</title></rect>
+<text class="muted" x="331.80" y="150.57" font-size="13">6月</text>
+<rect class="l1" x="331.80" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-06-02 · 14,530,289 Token</title></rect>
+<rect class="l1" x="331.80" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-06-03 · 23,818,572 Token</title></rect>
+<rect class="l1" x="331.80" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-06-04 · 19,037,125 Token</title></rect>
+<rect class="l2" x="331.80" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-06-05 · 152,741,298 Token</title></rect>
+<rect class="l2" x="331.80" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-06-06 · 109,507,718 Token</title></rect>
+<rect class="l1" x="346.88" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-06-07 · 19,568,553 Token</title></rect>
+<rect class="l2" x="346.88" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-06-08 · 119,852,801 Token</title></rect>
+<rect class="l1" x="346.88" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-06-09 · 9,392,839 Token</title></rect>
+<rect class="l1" x="346.88" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-06-10 · 23,003,615 Token</title></rect>
+<rect class="l1" x="346.88" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-06-11 · 77,143,707 Token</title></rect>
+<rect class="l1" x="346.88" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-06-12 · 68,082,950 Token</title></rect>
+<rect class="l1" x="346.88" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-06-13 · 37,135,259 Token</title></rect>
+<rect class="cursor-zero" x="361.96" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-06-14 · 0 Token</title></rect>
+<rect class="l1" x="361.96" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-06-15 · 63,261,211 Token</title></rect>
+<rect class="l1" x="361.96" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-06-16 · 33,659,989 Token</title></rect>
+<rect class="l1" x="361.96" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-06-17 · 10,409,724 Token</title></rect>
+<rect class="l2" x="361.96" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-06-18 · 105,273,120 Token</title></rect>
+<rect class="l1" x="361.96" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-06-19 · 2,634,676 Token</title></rect>
+<rect class="l1" x="361.96" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-06-20 · 21,370,334 Token</title></rect>
+<rect class="l2" x="377.04" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-06-21 · 142,436,662 Token</title></rect>
+<rect class="l1" x="377.04" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-06-22 · 79,964,638 Token</title></rect>
+<rect class="l2" x="377.04" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-06-23 · 108,639,914 Token</title></rect>
+<rect class="l2" x="377.04" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-06-24 · 139,441,199 Token</title></rect>
+<rect class="l2" x="377.04" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-06-25 · 158,940,032 Token</title></rect>
+<rect class="l2" x="377.04" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-06-26 · 119,793,400 Token</title></rect>
+<rect class="cursor-zero" x="377.04" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-06-27 · 0 Token</title></rect>
+<rect class="cursor-zero" x="392.12" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-06-28 · 0 Token</title></rect>
+<rect class="l1" x="392.12" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-06-29 · 48,828,622 Token</title></rect>
+<rect class="l1" x="392.12" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-06-30 · 23,958,538 Token</title></rect>
+<rect class="l1" x="392.12" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-07-01 · 63,494,367 Token</title></rect>
+<text class="muted" x="392.12" y="150.57" font-size="13">7月</text>
+<rect class="l1" x="392.12" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-07-02 · 44,692,055 Token</title></rect>
+<rect class="l1" x="392.12" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-07-03 · 79,147,529 Token</title></rect>
+<rect class="l1" x="392.12" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-07-04 · 48,586,043 Token</title></rect>
+<rect class="cursor-zero" x="407.20" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-07-05 · 0 Token</title></rect>
+<rect class="l1" x="407.20" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-07-06 · 19,665,548 Token</title></rect>
+<rect class="l1" x="407.20" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-07-07 · 50,599,844 Token</title></rect>
+<rect class="l1" x="407.20" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-07-08 · 74,883,861 Token</title></rect>
+<rect class="l2" x="407.20" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-07-09 · 119,300,268 Token</title></rect>
+<rect class="l2" x="407.20" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-07-10 · 107,671,176 Token</title></rect>
+<rect class="cursor-zero" x="407.20" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-07-11 · 0 Token</title></rect>
+<rect class="l1" x="422.29" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-07-12 · 8,682,235 Token</title></rect>
+<rect class="l1" x="422.29" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-07-13 · 25,889,779 Token</title></rect>
+<rect class="l1" x="422.29" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-07-14 · 33,544,987 Token</title></rect>
+<rect class="l2" x="422.29" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-07-15 · 99,242,199 Token</title></rect>
+<rect class="l1" x="422.29" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-07-16 · 23,229,283 Token</title></rect>
+<rect class="l1" x="422.29" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-07-17 · 41,819,029 Token</title></rect>
+<rect class="l1" x="422.29" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-07-18 · 14,237,067 Token</title></rect>
+<rect class="l1" x="437.37" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-07-19 · 229,556 Token</title></rect>
+<rect class="l1" x="437.37" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-07-20 · 8,011,696 Token</title></rect>
+<rect class="l2" x="437.37" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-07-21 · 100,298,530 Token</title></rect>
+<rect class="l1" x="437.37" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-07-22 · 40,209,861 Token</title></rect>
+<rect class="l1" x="437.37" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-07-23 · 2,958,438 Token</title></rect>
+<rect class="l2" x="437.37" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-07-24 · 141,029,167 Token</title></rect>
+<rect class="l2" x="437.37" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-07-25 · 113,332,431 Token</title></rect>
+<rect class="l1" x="452.45" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-07-26 · 23,109,105 Token</title></rect>
+<rect class="l1" x="452.45" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-07-27 · 33,542,238 Token</title></rect>
+<rect class="l1" x="452.45" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-07-28 · 66,167,814 Token</title></rect>
+<rect class="l2" x="452.45" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-07-29 · 98,546,893 Token</title></rect>
+<rect class="l2" x="452.45" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-07-30 · 166,767,895 Token</title></rect>
+<rect class="l2" x="452.45" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-07-31 · 113,384,193 Token</title></rect>
+<rect class="l1" x="452.45" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-08-01 · 45,157,111 Token</title></rect>
+<text class="muted" x="452.45" y="150.57" font-size="13">8月</text>
+<rect class="l1" x="467.53" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-08-02 · 68,329,060 Token</title></rect>
+<rect class="l1" x="467.53" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-08-03 · 53,018,162 Token</title></rect>
+<rect class="l1" x="467.53" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-08-04 · 29,516,384 Token</title></rect>
+<rect class="l1" x="467.53" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-08-05 · 1,890,960 Token</title></rect>
+<rect class="l2" x="467.53" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-08-06 · 123,485,350 Token</title></rect>
+<rect class="l2" x="467.53" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-08-07 · 91,799,994 Token</title></rect>
+<rect class="l1" x="467.53" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-08-08 · 23,089,555 Token</title></rect>
+<rect class="cursor-zero" x="482.61" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-08-09 · 0 Token</title></rect>
+<rect class="l1" x="482.61" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-08-10 · 49,800,776 Token</title></rect>
+<rect class="l1" x="482.61" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-08-11 · 55,414,233 Token</title></rect>
+<rect class="l1" x="482.61" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-08-12 · 5,948,601 Token</title></rect>
+<rect class="cursor-zero" x="482.61" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-08-13 · 0 Token</title></rect>
+<rect class="l1" x="482.61" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-08-14 · 8,374,501 Token</title></rect>
+<rect class="cursor-zero" x="482.61" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-08-15 · 0 Token</title></rect>
+<rect class="l1" x="497.69" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-08-16 · 9,820,943 Token</title></rect>
+<rect class="l2" x="497.69" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-08-17 · 142,391,846 Token</title></rect>
+<rect class="l2" x="497.69" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-08-18 · 118,306,853 Token</title></rect>
+<rect class="l1" x="497.69" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-08-19 · 45,810,308 Token</title></rect>
+<rect class="l1" x="497.69" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-08-20 · 8,168,539 Token</title></rect>
+<rect class="l1" x="497.69" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-08-21 · 31,864,983 Token</title></rect>
+<rect class="l1" x="497.69" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-08-22 · 10,791,790 Token</title></rect>
+<rect class="l1" x="512.78" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-08-23 · 495,339 Token</title></rect>
+<rect class="l1" x="512.78" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-08-24 · 51,167,869 Token</title></rect>
+<rect class="l2" x="512.78" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-08-25 · 141,035,587 Token</title></rect>
+<rect class="l2" x="512.78" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-08-26 · 112,260,847 Token</title></rect>
+<rect class="l2" x="512.78" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-08-27 · 87,621,977 Token</title></rect>
+<rect class="l2" x="512.78" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-08-28 · 143,253,290 Token</title></rect>
+<rect class="l1" x="512.78" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-08-29 · 65,366,154 Token</title></rect>
+<rect class="cursor-zero" x="527.86" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-08-30 · 0 Token</title></rect>
+<rect class="l2" x="527.86" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-08-31 · 102,477,924 Token</title></rect>
+<rect class="l2" x="527.86" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-09-01 · 160,883,140 Token</title></rect>
+<text class="muted" x="527.86" y="150.57" font-size="13">9月</text>
+<rect class="l3" x="527.86" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-09-02 · 224,226,381 Token</title></rect>
+<rect class="l2" x="527.86" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-09-03 · 150,399,353 Token</title></rect>
+<rect class="l1" x="527.86" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-09-04 · 70,329,142 Token</title></rect>
+<rect class="l1" x="527.86" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-09-05 · 70,299,483 Token</title></rect>
+<rect class="l1" x="542.94" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-09-06 · 79,281,964 Token</title></rect>
+<rect class="l1" x="542.94" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-09-07 · 57,373,780 Token</title></rect>
+<rect class="l1" x="542.94" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-09-08 · 79,673,071 Token</title></rect>
+<rect class="l1" x="542.94" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-09-09 · 2,737,351 Token</title></rect>
+<rect class="l1" x="542.94" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-09-10 · 3,298,809 Token</title></rect>
+<rect class="l1" x="542.94" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-09-11 · 21,756,388 Token</title></rect>
+<rect class="l1" x="542.94" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-09-12 · 3,451,672 Token</title></rect>
+<rect class="l1" x="558.02" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-09-13 · 1,219,019 Token</title></rect>
+<rect class="l1" x="558.02" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-09-14 · 2,399,789 Token</title></rect>
+<rect class="l1" x="558.02" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-09-15 · 18,760,366 Token</title></rect>
+<rect class="l1" x="558.02" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-09-16 · 16,530,479 Token</title></rect>
+<rect class="l1" x="558.02" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-09-17 · 20,407,248 Token</title></rect>
+<rect class="l1" x="558.02" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-09-18 · 600,218 Token</title></rect>
+<rect class="l1" x="558.02" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-09-19 · 646,812 Token</title></rect>
+<rect class="l1" x="573.10" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-09-20 · 34,283,735 Token</title></rect>
+<rect class="l1" x="573.10" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-09-21 · 894,218 Token</title></rect>
+<rect class="l1" x="573.10" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-09-22 · 1,572,082 Token</title></rect>
+<rect class="l1" x="573.10" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-09-23 · 1,099,732 Token</title></rect>
+<rect class="cursor-zero" x="573.10" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-09-24 · 0 Token</title></rect>
+<rect class="cursor-zero" x="573.10" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-09-25 · 0 Token</title></rect>
+<rect class="l2" x="573.10" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-09-26 · 86,317,780 Token</title></rect>
+<rect class="cursor-zero" x="588.18" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-09-27 · 0 Token</title></rect>
+<rect class="l2" x="588.18" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-09-28 · 90,199,057 Token</title></rect>
+<rect class="l2" x="588.18" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-09-29 · 91,110,533 Token</title></rect>
+<rect class="l1" x="588.18" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-09-30 · 12,685,119 Token</title></rect>
+<rect class="l1" x="588.18" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-10-01 · 1,494,469 Token</title></rect>
+<text class="muted" x="588.18" y="150.57" font-size="13">10月</text>
+<rect class="cursor-zero" x="588.18" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-10-02 · 0 Token</title></rect>
+<rect class="cursor-zero" x="588.18" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-10-03 · 0 Token</title></rect>
+<rect class="cursor-zero" x="603.27" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-10-04 · 0 Token</title></rect>
+<rect class="cursor-zero" x="603.27" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-10-05 · 0 Token</title></rect>
+<rect class="cursor-zero" x="603.27" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-10-06 · 0 Token</title></rect>
+<rect class="cursor-zero" x="603.27" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-10-07 · 0 Token</title></rect>
+<rect class="l1" x="603.27" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-10-08 · 830,843 Token</title></rect>
+<rect class="l1" x="603.27" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-10-09 · 217,189 Token</title></rect>
+<rect class="l1" x="603.27" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-10-10 · 574,688 Token</title></rect>
+<rect class="l1" x="618.35" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-10-11 · 2,779,165 Token</title></rect>
+<rect class="cursor-zero" x="618.35" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-10-12 · 0 Token</title></rect>
+<rect class="l1" x="618.35" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-10-13 · 8,152,967 Token</title></rect>
+<rect class="cursor-zero" x="618.35" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-10-14 · 0 Token</title></rect>
+<rect class="cursor-zero" x="618.35" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-10-15 · 0 Token</title></rect>
+<rect class="cursor-zero" x="618.35" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-10-16 · 0 Token</title></rect>
+<rect class="cursor-zero" x="618.35" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-10-17 · 0 Token</title></rect>
+<rect class="cursor-zero" x="633.43" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-10-18 · 0 Token</title></rect>
+<rect class="cursor-zero" x="633.43" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-10-19 · 0 Token</title></rect>
+<rect class="cursor-zero" x="633.43" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-10-20 · 0 Token</title></rect>
+<rect class="cursor-zero" x="633.43" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-10-21 · 0 Token</title></rect>
+<rect class="cursor-zero" x="633.43" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-10-22 · 0 Token</title></rect>
+<rect class="cursor-zero" x="633.43" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-10-23 · 0 Token</title></rect>
+<rect class="cursor-zero" x="633.43" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-10-24 · 0 Token</title></rect>
+<rect class="cursor-zero" x="648.51" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-10-25 · 0 Token</title></rect>
+<rect class="cursor-zero" x="648.51" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-10-26 · 0 Token</title></rect>
+<rect class="cursor-zero" x="648.51" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-10-27 · 0 Token</title></rect>
+<rect class="cursor-zero" x="648.51" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-10-28 · 0 Token</title></rect>
+<rect class="cursor-zero" x="648.51" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-10-29 · 0 Token</title></rect>
+<rect class="cursor-zero" x="648.51" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-10-30 · 0 Token</title></rect>
+<rect class="cursor-zero" x="648.51" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-10-31 · 0 Token</title></rect>
+<rect class="cursor-zero" x="663.59" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-11-01 · 0 Token</title></rect>
+<text class="muted" x="663.59" y="150.57" font-size="13">11月</text>
+<rect class="cursor-zero" x="663.59" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-11-02 · 0 Token</title></rect>
+<rect class="l1" x="663.59" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-11-03 · 22,081,801 Token</title></rect>
+<rect class="cursor-zero" x="663.59" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-11-04 · 0 Token</title></rect>
+<rect class="cursor-zero" x="663.59" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-11-05 · 0 Token</title></rect>
+<rect class="cursor-zero" x="663.59" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-11-06 · 0 Token</title></rect>
+<rect class="cursor-zero" x="663.59" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-11-07 · 0 Token</title></rect>
+<rect class="cursor-zero" x="678.67" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-11-08 · 0 Token</title></rect>
+<rect class="cursor-zero" x="678.67" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-11-09 · 0 Token</title></rect>
+<rect class="cursor-zero" x="678.67" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-11-10 · 0 Token</title></rect>
+<rect class="cursor-zero" x="678.67" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-11-11 · 0 Token</title></rect>
+<rect class="cursor-zero" x="678.67" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-11-12 · 0 Token</title></rect>
+<rect class="cursor-zero" x="678.67" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-11-13 · 0 Token</title></rect>
+<rect class="cursor-zero" x="678.67" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-11-14 · 0 Token</title></rect>
+<rect class="cursor-zero" x="693.76" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-11-15 · 0 Token</title></rect>
+<rect class="cursor-zero" x="693.76" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-11-16 · 0 Token</title></rect>
+<rect class="cursor-zero" x="693.76" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-11-17 · 0 Token</title></rect>
+<rect class="cursor-zero" x="693.76" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-11-18 · 0 Token</title></rect>
+<rect class="cursor-zero" x="693.76" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-11-19 · 0 Token</title></rect>
+<rect class="cursor-zero" x="693.76" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-11-20 · 0 Token</title></rect>
+<rect class="cursor-zero" x="693.76" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-11-21 · 0 Token</title></rect>
+<rect class="cursor-zero" x="708.84" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-11-22 · 0 Token</title></rect>
+<rect class="cursor-zero" x="708.84" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-11-23 · 0 Token</title></rect>
+<rect class="cursor-zero" x="708.84" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-11-24 · 0 Token</title></rect>
+<rect class="cursor-zero" x="708.84" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-11-25 · 0 Token</title></rect>
+<rect class="cursor-zero" x="708.84" y="95.33" width="12.08" height="12.08" rx="3"><title>2026-11-26 · 0 Token</title></rect>
+<rect class="cursor-zero" x="708.84" y="110.41" width="12.08" height="12.08" rx="3"><title>2026-11-27 · 0 Token</title></rect>
+<rect class="cursor-zero" x="708.84" y="125.49" width="12.08" height="12.08" rx="3"><title>2026-11-28 · 0 Token</title></rect>
+<rect class="cursor-zero" x="723.92" y="35.00" width="12.08" height="12.08" rx="3"><title>2026-11-29 · 0 Token</title></rect>
+<rect class="cursor-zero" x="723.92" y="50.08" width="12.08" height="12.08" rx="3"><title>2026-11-30 · 0 Token</title></rect>
+<rect class="cursor-zero" x="723.92" y="65.16" width="12.08" height="12.08" rx="3"><title>2026-12-01 · 0 Token</title></rect>
+<text class="muted" x="710.00" y="150.57" font-size="13">12月</text>
+<rect class="cursor-zero" x="723.92" y="80.24" width="12.08" height="12.08" rx="3"><title>2026-12-02 · 0 Token</title></rect>
+<text class="muted" x="0" y="172.57" font-size="11">数据截至 2026-12-02</text>
+<text class="muted" x="635" y="172.57" font-size="11">较少</text>
+<rect class="l1" x="663" y="163.57" width="9" height="9" rx="2"/>
+<rect class="l2" x="675" y="163.57" width="9" height="9" rx="2"/>
+<rect class="l3" x="687" y="163.57" width="9" height="9" rx="2"/>
+<rect class="l4" x="699" y="163.57" width="9" height="9" rx="2"/>
+<text class="muted" x="736" y="172.57" text-anchor="end" font-size="11">较多</text>
 </svg>
