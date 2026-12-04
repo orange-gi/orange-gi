@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="126" viewBox="0 0 340 126" role="img" aria-labelledby="title desc">
 <title id="title">Cursor 使用统计</title>
-<desc id="desc">年内 Token 数 13,397,972,267 Token；年内单日峰值 334,815,150 Token；最长 Agent 用时 3,721 秒；最长连续天数 60 天；当前连续天数 0 天</desc>
+<desc id="desc">年内 Token 数 13,397,972,267 Token；年内单日峰值 334,815,150 Token；最长 Agent 用时 0 秒；最长连续天数 60 天；当前连续天数 0 天</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif;fill:#1f2328}.caption{fill:#63676c}.frame{fill:#fff;stroke:#e8e8e8}.divider{stroke:#ededed}
 @media(prefers-color-scheme:dark){text{fill:#f0f3f6}.caption{fill:#aab1ba}.frame{fill:#0d1117;stroke:#30363d}.divider{stroke:#262c35}}</style>
 <rect class="frame" x=".5" y=".5" width="339" height="125" rx="16"/>
@@ -12,8 +12,8 @@
 <text x="170.0" y="27" text-anchor="middle" font-size="16" font-weight="500">3.3亿</text>
 <text class="caption" x="170.0" y="48" text-anchor="middle" font-size="14">年内单日峰值</text></g>
 <path class="divider" d="M226.7 13v37"/>
-<g><title>最长 Agent 用时 3,721 秒</title>
-<text x="283.3" y="27" text-anchor="middle" font-size="16" font-weight="500">1 小时 2 分钟</text>
+<g><title>最长 Agent 用时 0 秒</title>
+<text x="283.3" y="27" text-anchor="middle" font-size="16" font-weight="500">0 秒</text>
 <text class="caption" x="283.3" y="48" text-anchor="middle" font-size="14">最长 Agent 用时</text></g>
 <path class="divider" d="M13 63h314"/>
 <g><title>最长连续天数 60 天</title>
