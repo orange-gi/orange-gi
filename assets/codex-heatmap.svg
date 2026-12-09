@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="736" height="176" viewBox="0 0 736 176" role="img" aria-labelledby="title desc">
 <title id="title">Codex Token 活动</title>
-<desc id="desc">2026-01-01 至 2026-12-06 的按日 Token 数。灰格表示未报告活动，带边框的灰格表示官方报告为零。</desc>
+<desc id="desc">2026-01-01 至 2026-12-08 的按日 Token 数。灰格表示未报告活动，带边框的灰格表示官方报告为零。</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif;fill:#1f2328}.muted{fill:#63676c}.surface{fill:#fff}.missing,.zero{fill:#f0efed}.zero{stroke:#a8adb3;stroke-width:1}
 .l1{fill:#c7e3ff}.l2{fill:#68b0fc}.l3{fill:#0580f5}.l4{fill:#034d95}
 @media(prefers-color-scheme:dark){text{fill:#f0f3f6}.muted{fill:#aab1ba}.surface{fill:#0d1117}.missing,.zero{fill:#21262d}.zero{stroke:#747d89}.l1{fill:#224a72}.l2{fill:#2775bf}.l3{fill:#3295fa}.l4{fill:#83c4ff}}</style>
@@ -359,7 +359,9 @@
 <rect class="l2" x="709.44" y="108.90" width="11.78" height="11.78" rx="3"><title>2026-12-04 · 1,419,088,554 Token</title></rect>
 <rect class="l2" x="709.44" y="123.68" width="11.78" height="11.78" rx="3"><title>2026-12-05 · 1,600,241,375 Token</title></rect>
 <rect class="l1" x="724.22" y="35.00" width="11.78" height="11.78" rx="3"><title>2026-12-06 · 51,841,714 Token</title></rect>
-<text class="muted" x="0" y="170.46" font-size="11">数据截至 2026-12-06</text>
+<rect class="l1" x="724.22" y="49.78" width="11.78" height="11.78" rx="3"><title>2026-12-07 · 604,307,900 Token</title></rect>
+<rect class="l1" x="724.22" y="64.56" width="11.78" height="11.78" rx="3"><title>2026-12-08 · 382,854,577 Token</title></rect>
+<text class="muted" x="0" y="170.46" font-size="11">数据截至 2026-12-08</text>
 <text class="muted" x="635" y="170.46" font-size="11">较少</text>
 <rect class="l1" x="663" y="161.46" width="9" height="9" rx="2"/>
 <rect class="l2" x="675" y="161.46" width="9" height="9" rx="2"/>
