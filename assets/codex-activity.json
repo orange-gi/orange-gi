@@ -14,15 +14,15 @@
   },
   "summary": {
     "official": {
-      "lifetimeTokens": 113520990898,
+      "lifetimeTokens": 113723449979,
       "peakDailyTokens": 5084070111,
       "longestRunningTurnSec": 102397,
       "currentStreakDays": 84,
       "longestStreakDays": 84
     },
-    "yearReportedTokens": 113520990898,
+    "yearReportedTokens": 113723449979,
     "yearActiveDays": 131,
-    "allReturnedBucketsTokens": 113520990898,
+    "allReturnedBucketsTokens": 113723449979,
     "returnedBucketsMatchLifetime": true,
     "comparisonNote": "Lifetime and returned daily buckets may have different coverage; a mismatch does not invalidate returned dates."
   },
@@ -549,7 +549,7 @@
     },
     {
       "date": "2026-12-12",
-      "tokens": 1698930612
+      "tokens": 1901389693
     }
   ],
   "heatmap": {
