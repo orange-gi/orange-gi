@@ -1,7 +1,7 @@
 {
   "source": "https://cursor.com/@insterest",
   "year": 2026,
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-18",
   "note": "Year totals and peak use exact counts supplied by the public Cursor profile. The longest agent and streak metrics come directly from its public profile stats. Days with tokensApprox only come from rounded public calendar labels.",
   "summary": {
     "tokens": 13397972267,
@@ -2113,11 +2113,23 @@
       "tokensApprox": 0,
       "label": "Dec 16, 2026",
       "tokens": 0
+    },
+    {
+      "date": "2026-12-17",
+      "tokensApprox": 0,
+      "label": "Dec 17, 2026",
+      "tokens": 0
+    },
+    {
+      "date": "2026-12-18",
+      "tokensApprox": 0,
+      "label": "Dec 18, 2026",
+      "tokens": 0
     }
   ],
   "heatmap": {
     "startDate": "2026-01-01",
-    "endDate": "2026-12-16",
+    "endDate": "2026-12-18",
     "priorYearDays": []
   }
 }
