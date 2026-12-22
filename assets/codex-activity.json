@@ -10,19 +10,19 @@
   "year": 2026,
   "coverage": {
     "firstReportedDate": "2026-05-14",
-    "lastReportedDate": "2026-12-20"
+    "lastReportedDate": "2026-12-21"
   },
   "summary": {
     "official": {
-      "lifetimeTokens": 165029995773,
+      "lifetimeTokens": 172737667810,
       "peakDailyTokens": 14150987229,
       "longestRunningTurnSec": 102397,
-      "currentStreakDays": 92,
-      "longestStreakDays": 92
+      "currentStreakDays": 93,
+      "longestStreakDays": 93
     },
-    "yearReportedTokens": 165029995773,
-    "yearActiveDays": 139,
-    "allReturnedBucketsTokens": 165029995773,
+    "yearReportedTokens": 172737667810,
+    "yearActiveDays": 140,
+    "allReturnedBucketsTokens": 172737667810,
     "returnedBucketsMatchLifetime": true,
     "comparisonNote": "Lifetime and returned daily buckets may have different coverage; a mismatch does not invalidate returned dates."
   },
@@ -581,12 +581,16 @@
     },
     {
       "date": "2026-12-20",
-      "tokens": 3594136385
+      "tokens": 3689436746
+    },
+    {
+      "date": "2026-12-21",
+      "tokens": 7612371676
     }
   ],
   "heatmap": {
     "startDate": "2026-01-01",
-    "endDate": "2026-12-20",
+    "endDate": "2026-12-21",
     "priorYearDays": []
   }
 }
