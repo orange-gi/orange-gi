@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="736" height="172" viewBox="0 0 736 172" role="img" aria-labelledby="title desc">
 <title id="title">Codex Token 活动</title>
-<desc id="desc">2026-01-01 至 2026-12-21 的按日 Token 数。灰格表示未报告活动，带边框的灰格表示官方报告为零。</desc>
+<desc id="desc">2026-01-01 至 2026-12-22 的按日 Token 数。灰格表示未报告活动，带边框的灰格表示官方报告为零。</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif;fill:#1f2328}.muted{fill:#63676c}.surface{fill:#fff}.missing,.zero{fill:#f0efed}.zero{stroke:#a8adb3;stroke-width:1}
 .l1{fill:#c7e3ff}.l2{fill:#68b0fc}.l3{fill:#0580f5}.l4{fill:#034d95}
 @media(prefers-color-scheme:dark){text{fill:#f0f3f6}.muted{fill:#aab1ba}.surface{fill:#0d1117}.missing,.zero{fill:#21262d}.zero{stroke:#747d89}.l1{fill:#224a72}.l2{fill:#2775bf}.l3{fill:#3295fa}.l4{fill:#83c4ff}}</style>
@@ -373,8 +373,9 @@
 <rect class="l1" x="710.58" y="106.06" width="11.21" height="11.21" rx="3"><title>2026-12-18 · 3,095,059,480 Token</title></rect>
 <rect class="l3" x="710.58" y="120.27" width="11.21" height="11.21" rx="3"><title>2026-12-19 · 8,454,901,925 Token</title></rect>
 <rect class="l2" x="724.79" y="35.00" width="11.21" height="11.21" rx="3"><title>2026-12-20 · 3,689,436,746 Token</title></rect>
-<rect class="l3" x="724.79" y="49.21" width="11.21" height="11.21" rx="3"><title>2026-12-21 · 7,612,371,676 Token</title></rect>
-<text class="muted" x="0" y="166.48" font-size="11">数据截至 2026-12-21</text>
+<rect class="l3" x="724.79" y="49.21" width="11.21" height="11.21" rx="3"><title>2026-12-21 · 7,913,062,512 Token</title></rect>
+<rect class="l1" x="724.79" y="63.42" width="11.21" height="11.21" rx="3"><title>2026-12-22 · 1,038,708,311 Token</title></rect>
+<text class="muted" x="0" y="166.48" font-size="11">数据截至 2026-12-22</text>
 <text class="muted" x="635" y="166.48" font-size="11">较少</text>
 <rect class="l1" x="663" y="157.48" width="9" height="9" rx="2"/>
 <rect class="l2" x="675" y="157.48" width="9" height="9" rx="2"/>
