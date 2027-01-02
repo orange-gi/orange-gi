@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="287" viewBox="0 0 340 287" role="img" aria-labelledby="title desc">
 <title id="title">Cursor Token 活动</title>
-<desc id="desc">2026-02-01 至 2027-01-01 的按日 Token 数。较浅的灰格为未报告活动，较深的灰格为已报告零使用。</desc>
+<desc id="desc">2026-02-01 至 2027-01-02 的按日 Token 数。较浅的灰格为未报告活动，较深的灰格为已报告零使用。</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif;fill:#1f2328}.muted{fill:#63676c}.surface{fill:#fff}.missing,.zero{fill:#f0efed}.zero{stroke:#a8adb3;stroke-width:1}
 .l1{fill:#c7e3ff}.l2{fill:#68b0fc}.l3{fill:#0580f5}.l4{fill:#034d95}
 @media(prefers-color-scheme:dark){text{fill:#f0f3f6}.muted{fill:#aab1ba}.surface{fill:#0d1117}.missing,.zero{fill:#21262d}.zero{stroke:#747d89}.l1{fill:#224a72}.l2{fill:#2775bf}.l3{fill:#3295fa}.l4{fill:#83c4ff}}.cursor-zero{fill:#e2e5e8}@media(prefers-color-scheme:dark){.cursor-zero{fill:#303842}}</style>
@@ -354,7 +354,8 @@
 <rect class="cursor-zero" x="290.23" y="210.12" width="10.19" height="10.19" rx="3"><title>2026-12-31 · 0 Token</title></rect>
 <rect class="cursor-zero" x="290.23" y="223.31" width="10.19" height="10.19" rx="3"><title>2027-01-01 · 0 Token</title></rect>
 <text class="muted" x="290.23" y="259.69" font-size="13">1月</text>
-<text class="muted" x="0" y="281.69" font-size="11">数据截至 2027-01-01</text>
+<rect class="cursor-zero" x="290.23" y="236.50" width="10.19" height="10.19" rx="3"><title>2027-01-02 · 0 Token</title></rect>
+<text class="muted" x="0" y="281.69" font-size="11">数据截至 2027-01-02</text>
 <text class="muted" x="239" y="281.69" font-size="11">较少</text>
 <rect class="l1" x="267" y="272.69" width="9" height="9" rx="2"/>
 <rect class="l2" x="279" y="272.69" width="9" height="9" rx="2"/>
